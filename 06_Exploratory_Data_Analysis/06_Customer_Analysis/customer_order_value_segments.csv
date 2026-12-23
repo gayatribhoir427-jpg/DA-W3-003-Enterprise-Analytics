@@ -1,6 +1,0 @@
-Order_Value_Segment,Total_Orders,Unique_Customers,Total_Order_Value,Average_Order_Value,Average_Quantity,Order_Share_Percent,Sales_Share_Percent
-Below £50,2415,1237,56594.33,23.43,14.36,6.53,0.33
-£50-£100,2093,1219,160442.62,76.66,46.31,5.66,0.92
-£100-£250,10865,3617,1841512.56,169.49,101.48,29.39,10.6
-£250-£500,12975,3668,4580095.58,352.99,211.24,35.1,26.36
-Above £500,8621,2142,10736141.18,1245.35,758.49,23.32,61.79

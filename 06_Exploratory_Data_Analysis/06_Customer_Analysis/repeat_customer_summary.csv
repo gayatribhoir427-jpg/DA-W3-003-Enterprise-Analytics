@@ -1,3 +1,0 @@
-Customer_Type,Total_Customers,Total_Invoices,Total_Positive_Sales,Total_Cancellation_Indicators,Total_Net_Transaction_Value,Total_Positive_Quantity,Customer_Share_Percent,Revenue_Share_Percent,Average_Invoices_Per_Customer,Average_Positive_Sales_Per_Customer,Average_Sales_Per_Invoice
-One-Time Customer,1461,1461,445252.692,-57428.549999999996,387824.142,358006,24.58768091551666,2.5626342900451715,1.0,304.75885831622173,304.75885831622173
-Repeat Customer,4481,43415,16929551.576,-1027384.43,15902167.146,10155946,75.41231908448334,97.43736570995483,9.688685561258648,3778.074442311984,389.9470592191639

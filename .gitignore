@@ -32,3 +32,10 @@ desktop.ini
 *.tmp
 *.bak
 ~$*
+
+# Exclude generated analytical CSV outputs
+*.csv
+
+# Exclude generated Excel files
+*.xlsx
+*.xls
