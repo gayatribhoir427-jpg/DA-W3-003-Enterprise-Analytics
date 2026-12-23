@@ -154,6 +154,34 @@ Before publishing, make sure that the repository does **not** contain:
 Include only files you are permitted to share. If the PBIX is too large for ordinary GitHub hosting, keep it in approved external storage and link to it from the README, or use Git LFS after checking its current limits and cost.
 
 
+## 📊 Power BI Dashboard Preview
+
+The project includes two interactive Power BI dashboard pages designed to analyse business performance and customer purchasing behaviour.
+
+### 1. Executive Sales Overview
+
+This dashboard presents key business KPIs, monthly positive sales trends, country-wise sales performance, and the top 10 products by positive sales.
+
+![Executive Sales Overview](07_Power_BI_Dashboard/02_Dashboard_Screenshots/Executive_Sales_Overview.png)
+
+### 2. Customer Behaviour & RFM Analysis
+
+This dashboard explores customer purchasing patterns, repeat customer rates, one-time customers, top customers by sales, and RFM customer segmentation.
+
+![Customer Behaviour and RFM Analysis](07_Power_BI_Dashboard/02_Dashboard_Screenshots/Customer_Behaviour_RFM_Analysis.png)
+
+## 🚀 Project Highlights
+
+- Analysed more than 1 million retail transaction records.
+- Performed data cleaning and exploratory data analysis using Python.
+- Used SQL for business queries and analytical views.
+- Developed interactive Power BI dashboards.
+- Identified repeat customer behaviour, revenue trends, and customer segments.
+
+## 🛠️ Tools and Technologies
+
+Python | Pandas | NumPy | SQL | SQLite | Power BI | DAX | Excel | GitHub
+
 ## Author
 
 **Gayatri Bhoir**  
