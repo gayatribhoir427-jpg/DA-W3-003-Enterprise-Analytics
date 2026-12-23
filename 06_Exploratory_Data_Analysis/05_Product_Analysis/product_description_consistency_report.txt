@@ -1,0 +1,80 @@
+
+PRODUCT DESCRIPTION CONSISTENCY REPORT
+======================================
+
+Total dataset records: 1033036
+
+Records with valid product codes: 1033036
+
+Records with valid descriptions: 1031705
+
+Unique product codes: 5304
+
+Products with multiple descriptions:
+1190
+
+Products with a single description:
+3759
+
+Products with no valid descriptions:
+355
+
+Total description variations:
+6505
+
+Products with missing description records:
+840
+
+Total missing description records:
+1331
+
+TOP PRODUCTS WITH MULTIPLE DESCRIPTIONS:
+
+Product_Code  Total_Product_Records  Unique_Description_Count  Total_Described_Records    Consistency_Status  Missing_Description_Records
+       22423                   4306                         7                     4305 MULTIPLE DESCRIPTIONS                            1
+       20713                   1350                         7                     1344 MULTIPLE DESCRIPTIONS                            6
+       23084                   1048                         7                     1038 MULTIPLE DESCRIPTIONS                           10
+       22734                    791                         7                      786 MULTIPLE DESCRIPTIONS                            5
+       21181                   1853                         6                     1849 MULTIPLE DESCRIPTIONS                            4
+       85175                    462                         6                      461 MULTIPLE DESCRIPTIONS                            1
+       21830                    269                         6                      267 MULTIPLE DESCRIPTIONS                            2
+       22719                    256                         6                      251 MULTIPLE DESCRIPTIONS                            5
+      85123A                   5653                         5                     5653 MULTIPLE DESCRIPTIONS                            0
+       21843                   1689                         5                     1689 MULTIPLE DESCRIPTIONS                            0
+       22502                    959                         5                      955 MULTIPLE DESCRIPTIONS                            4
+       22501                    812                         5                      807 MULTIPLE DESCRIPTIONS                            5
+      47566B                    788                         5                      784 MULTIPLE DESCRIPTIONS                            4
+       23343                    498                         5                      498 MULTIPLE DESCRIPTIONS                            0
+       22740                    304                         5                      303 MULTIPLE DESCRIPTIONS                            1
+
+PRODUCT CODE 85099B INVESTIGATION:
+
+Product_Code     Description_Normalized  Description_Record_Count  Unique_Description_Count    Consistency_Status
+      85099B    JUMBO BAG RED RETROSPOT                      3363                         3 MULTIPLE DESCRIPTIONS
+      85099B JUMBO BAG RED WHITE SPOTTY                       550                         3 MULTIPLE DESCRIPTIONS
+      85099B    RED RETROSPOT JUMBO BAG                       218                         3 MULTIPLE DESCRIPTIONS
+
+VALIDATION:
+
+Description count reconciliation: True
+
+Product count reconciliation: True
+
+Missing description reconciliation: True
+
+Unique product code reconciliation: True
+
+IMPORTANT NOTES:
+
+1. Description variations are identified after trimming
+   spaces and converting text to uppercase.
+
+2. Known missing-value placeholders are excluded
+   from valid description counts.
+
+3. Different descriptions are flagged for investigation,
+   not automatically classified as incorrect.
+
+4. No product descriptions are automatically replaced.
+
+5. No transaction records are deleted or modified.

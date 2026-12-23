@@ -1,0 +1,7 @@
+Cancellation_Ratio_Segment,Total_Customers,Total_Positive_Sales,Total_Cancellation_Value,Average_Cancellation_Ratio
+No Cancellation Indicator,3367,3156089.18,0.0,0.0
+Not Comparable (No Positive Sales),61,0.0,61049.67,
+Low (0-5%),1837,10674701.92,177903.68,1.72
+Moderate (5-10%),299,1808518.29,121353.45,7.12
+High (10-25%),225,1047094.3,173048.63,15.49
+Very High (>25%),150,688400.56,551457.55,69.35

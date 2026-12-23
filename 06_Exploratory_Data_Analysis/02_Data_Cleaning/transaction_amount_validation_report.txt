@@ -1,0 +1,29 @@
+
+TRANSACTION AMOUNT VALIDATION REPORT
+====================================
+
+Total records: 1033036
+
+Formula:
+Line_Amount = Quantity * Price
+
+Validation passed: True
+
+Line amount summary:
+count    1.033036e+06
+mean     1.825254e+01
+std      2.956873e+02
+min     -1.684696e+05
+25%      3.750000e+00
+50%      9.920000e+00
+75%      1.770000e+01
+max      1.684696e+05
+
+Negative line amounts: 19108
+Zero line amounts: 6014
+Positive line amounts: 1007914
+
+Note:
+Negative amounts are retained for analysis.
+Zero-price transactions are retained.
+No records were deleted.

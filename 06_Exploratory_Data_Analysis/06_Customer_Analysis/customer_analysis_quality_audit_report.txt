@@ -1,0 +1,141 @@
+===========================================================================
+CONSOLIDATED CUSTOMER ANALYSIS QUALITY AUDIT
+DA-W3-003 - ENTERPRISE ANALYTICS
+===========================================================================
+
+Total checks: 35
+Passed: 35
+Review required: 0
+
+===========================================================================
+AUDIT CHECK DETAILS
+===========================================================================
+
+[PASS] Transaction Summary has unique customer records
+       Rows: 5,942; Unique IDs: 5,942; Duplicates: 0; Missing IDs: 0
+
+[PASS] Revenue Ranking has unique customer records
+       Rows: 5,942; Unique IDs: 5,942; Duplicates: 0; Missing IDs: 0
+
+[PASS] Value Segmentation has unique customer records
+       Rows: 5,942; Unique IDs: 5,942; Duplicates: 0; Missing IDs: 0
+
+[PASS] Repeat Segmentation has unique customer records
+       Rows: 5,942; Unique IDs: 5,942; Duplicates: 0; Missing IDs: 0
+
+[PASS] Purchase Frequency has unique customer records
+       Rows: 5,942; Unique IDs: 5,942; Duplicates: 0; Missing IDs: 0
+
+[PASS] Order Summary has unique customer records
+       Rows: 5,878; Unique IDs: 5,878; Duplicates: 0; Missing IDs: 0
+
+[PASS] Retention Details has unique customer records
+       Rows: 5,878; Unique IDs: 5,878; Duplicates: 0; Missing IDs: 0
+
+[PASS] RFM Segmentation has unique customer records
+       Rows: 5,942; Unique IDs: 5,942; Duplicates: 0; Missing IDs: 0
+
+[PASS] Core customer datasets have matching customer populations
+       Compared transaction, revenue, value, repeat and frequency datasets.
+
+[PASS] Transaction summary vs revenue ranking customer IDs
+       First dataset: 5,942 IDs; Second dataset: 5,942 IDs; Only in first: 0; Only in second: 0
+
+[PASS] Transaction summary vs value segmentation customer IDs
+       First dataset: 5,942 IDs; Second dataset: 5,942 IDs; Only in first: 0; Only in second: 0
+
+[PASS] Transaction summary vs repeat segmentation customer IDs
+       First dataset: 5,942 IDs; Second dataset: 5,942 IDs; Only in first: 0; Only in second: 0
+
+[PASS] Transaction summary vs purchase frequency customer IDs
+       First dataset: 5,942 IDs; Second dataset: 5,942 IDs; Only in first: 0; Only in second: 0
+
+[PASS] Transaction Summary positive sales reconcile with transaction summary
+       Difference: £0.00
+
+[PASS] Revenue Ranking positive sales reconcile with transaction summary
+       Difference: £0.00
+
+[PASS] Value Segmentation positive sales reconcile with transaction summary
+       Difference: £0.00
+
+[PASS] Repeat Segmentation positive sales reconcile with transaction summary
+       Difference: £0.00
+
+[PASS] Purchase Frequency positive sales reconcile with transaction summary
+       Difference: £0.00
+
+[PASS] Order details vs order summary sales
+       Difference: £0.00
+
+[PASS] Order details vs retention details sales
+       Difference: £0.00
+
+[PASS] Retention status customer counts match detailed records
+       Detailed customers: 5,878; Summary customers: 5,878
+
+[PASS] Retention status sales match detailed records
+       Compared positive sales for every retention status.
+
+[PASS] Retention value analysis matches retention details
+       Compared customer counts and sales by retention status.
+
+[PASS] Potential churn file contains exactly At Risk and High Risk customers
+       Expected: 1,224; Actual: 1,224; Missing: 0; Unexpected: 0
+
+[PASS] Potential churn file contains no duplicate customers
+       Duplicate rows: 0
+
+[PASS] Potential churn file contains only At Risk and High Risk statuses
+       Statuses: ['At Risk', 'High Risk']
+
+[PASS] Expected purchase intervals are positive
+       Valid cadence records: 4,189; Minimum interval: 1.0
+
+[PASS] Purchase frequency summary customer count matches detail
+       Summary: 5,942; Detail: 5,942
+
+[PASS] Purchase frequency summary sales match detail
+       Difference: £0.00
+
+[PASS] RFM segment summary customer count matches detail
+       Summary: 5,942; Detail: 5,942
+
+[PASS] RFM scores are within expected range
+       R, F and M scores should each be between 1 and 5.
+
+[PASS] Cohort sizes match qualifying customer population
+       Cohort customers: 5,878; Retention customers: 5,878
+
+[PASS] Geographic summary sales match customer-country details
+       Difference: £0.00
+
+[PASS] Cancellation summary customers exist in cancellation comparison
+       Cancellation customers: 2,572; Comparison customers: 5,939; Missing: 0
+
+[PASS] Cancellation absolute values are non-negative
+       Checked cancellation absolute value column.
+
+===========================================================================
+KEY CUSTOMER ANALYSIS METRICS
+===========================================================================
+Transaction Summary customer count: 5942.0 (Transaction Summary)
+Revenue Ranking customer count: 5942.0 (Revenue Ranking)
+Value Segmentation customer count: 5942.0 (Value Segmentation)
+Repeat Segmentation customer count: 5942.0 (Repeat Segmentation)
+Purchase Frequency customer count: 5942.0 (Purchase Frequency)
+Order Summary customer count: 5878.0 (Order Summary)
+Retention Details customer count: 5878.0 (Retention Details)
+RFM Segmentation customer count: 5942.0 (RFM Segmentation)
+Transaction Summary positive sales: 17374804.27 (Transaction Summary)
+Revenue Ranking positive sales: 17374804.27 (Revenue Ranking)
+Value Segmentation positive sales: 17374804.27 (Value Segmentation)
+Repeat Segmentation positive sales: 17374804.27 (Repeat Segmentation)
+Purchase Frequency positive sales: 17374804.27 (Purchase Frequency)
+Order details positive sales: 17374786.27 (Customer order value details)
+Retention details positive sales: 17374786.27 (Customer retention risk details)
+Customer-country positive sales: 17374786.25 (Customer country analysis)
+
+===========================================================================
+AUDIT RESULT: ALL CHECKS PASSED
+===========================================================================

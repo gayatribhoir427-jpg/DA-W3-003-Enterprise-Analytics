@@ -1,0 +1,31 @@
+CUSTOMER REVENUE CONCENTRATION REPORT
+=================================================================
+
+Total customers: 5,942
+Total positive sales: £17,374,804.27
+
+REVENUE CONCENTRATION
+-----------------------------------------------------------------
+   Customer_Group  Number_of_Customers  Positive_Sales_Value  Revenue_Share_Percent
+ Top 10 Customers                   10           2787079.440              16.040926
+ Top 20 Customers                   20           3802069.170              21.882659
+ Top 50 Customers                   50           5270586.983              30.334655
+Top 100 Customers                  100           6524982.693              37.554280
+Top 250 Customers                  250           8602823.594              49.513212
+Top 500 Customers                  500          10593516.486              60.970566
+    All Customers                 5942          17374804.268             100.000000
+
+PARETO ANALYSIS
+-----------------------------------------------------------------
+Customers reaching at least 80% sales: 1,354
+Customer share: 22.79%
+
+VALIDATION RESULTS
+-----------------------------------------------------------------
+Customer ranking contains all customers: PASSED
+Customer ranking has no duplicate IDs: PASSED
+Ranking is in descending sales order: PASSED
+Revenue shares total approximately 100%: PASSED
+Final cumulative revenue share is 100%: PASSED
+Concentration table includes all customers: PASSED
+Top 10 revenue does not exceed total revenue: PASSED

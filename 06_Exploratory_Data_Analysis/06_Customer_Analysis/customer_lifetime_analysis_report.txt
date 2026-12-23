@@ -1,0 +1,43 @@
+CUSTOMER LIFETIME AND RELATIONSHIP ANALYSIS
+===========================================================================
+
+Reference date: 2011-12-09
+Total customers: 5,942
+
+RELATIONSHIP DURATION SUMMARY
+---------------------------------------------------------------------------
+Relationship_Duration_Segment  Total_Customers  Average_Relationship_Days  Minimum_Relationship_Days  Maximum_Relationship_Days  Average_Invoices  Customer_Share_Percent
+                    0-30 Days             1887                   2.482247                          0                         30          1.320085               31.756984
+                   31-90 Days              407                  58.606880                         31                         90          3.412776                6.849546
+                  91-180 Days              463                 131.980562                         91                        179          4.129590                7.791989
+                 181-365 Days              887                 274.534386                        181                        365          5.520857               14.927634
+             More Than 1 Year             2298                 568.095300                        366                        738         14.876849               38.673847
+
+CUSTOMER RECENCY SUMMARY
+---------------------------------------------------------------------------
+        Customer_Recency_Segment  Total_Customers  Average_Days_Since_Last_Purchase  Minimum_Days_Since_Last_Purchase  Maximum_Days_Since_Last_Purchase  Average_Invoices  Customer_Share_Percent
+           Active - Last 30 Days             1714                         12.690782                                 0                                30         15.046091               28.845507
+          Recent - 31 to 90 Days             1204                         55.824751                                31                                89          6.823090               20.262538
+       Inactive - 91 to 180 Days              592                        132.778716                                91                               180          5.895270                9.962975
+       Dormant - 181 to 365 Days              797                        261.933501                               182                               365          4.292346               13.412992
+Long Inactive - More Than 1 Year             1635                        505.607951                               366                               738          2.422630               27.515988
+
+KEY INSIGHTS
+---------------------------------------------------------------------------
+Average relationship duration: 275.77 days
+Average customer tenure: 478.23 days
+Average days since last purchase: 202.46 days
+
+VALIDATION RESULTS
+---------------------------------------------------------------------------
+All customer IDs present: PASSED
+One row per customer: PASSED
+Customer count reconciliation: PASSED
+No negative relationship duration: PASSED
+No negative recency values: PASSED
+First purchase not after last purchase: PASSED
+Relationship duration reconciliation: PASSED
+Duration segment classification complete: PASSED
+Recency segment classification complete: PASSED
+Duration customer count reconciliation: PASSED
+Recency customer count reconciliation: PASSED

@@ -1,0 +1,2 @@
+Invoice,StockCode,Description,Quantity,InvoiceDate,Price,Customer ID,Country,Source_Sheet,Description_Quality_Status,Invoice_Quality_Status
+,POST,POSTAGE,1,2011-12-09 12:50:00,18.0,12680.0,France,Year 2010-2011,Available,Missing_Invoice

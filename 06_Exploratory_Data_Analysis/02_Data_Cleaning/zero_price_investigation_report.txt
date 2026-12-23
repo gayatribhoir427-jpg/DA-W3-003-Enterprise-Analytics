@@ -1,0 +1,63 @@
+
+ZERO-PRICE TRANSACTION INVESTIGATION
+====================================
+
+Total dataset records: 1033036
+Zero-price records: 6014
+
+Quantity classification:
+Positive: 2621
+Negative: 3393
+Zero: 0
+
+Missing Customer ID: 5944
+Missing Description: 1301
+
+C-prefixed invoices: 0
+Other invoices: 6014
+
+Top StockCodes:
+StockCode
+46000M    17
+79321     17
+22501     17
+23084     16
+21116     15
+22423     15
+46000S    14
+84990     13
+20713     13
+22734     13
+35965     13
+22502     12
+84016     11
+22469     11
+71477     10
+22139     10
+22470     10
+22627     10
+22087     10
+22950     10
+
+Top descriptions:
+Description
+check                            160
+?                                 91
+damages                           84
+damaged                           81
+found                             28
+missing                           27
+sold as set on dotcom             20
+CHILLI LIGHTS                     17
+Damaged                           17
+adjustment                        16
+OWL DOORSTOP                      15
+POLYESTER FILLER PAD 45x45cm      12
+dotcom                            12
+POLYESTER FILLER PAD 40x40cm      10
+MINT KITCHEN SCALES               10
+smashed                            9
+Found                              9
+RED KITCHEN SCALES                 9
+FRENCH BLUE METAL DOOR SIGN 1      9
+thrown away                        9

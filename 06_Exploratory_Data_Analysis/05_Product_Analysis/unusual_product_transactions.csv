@@ -1,0 +1,3 @@
+Invoice,Product_Code,Description,Quantity,InvoiceDate,Price,Line_Amount,Transaction_Value_Status,Country
+581483,23843,"PAPER CRAFT , LITTLE BIRDIE",80995,2011-12-09 09:15:00,2.08,168469.6,Standard_Positive_Value,United Kingdom
+C581484,23843,"PAPER CRAFT , LITTLE BIRDIE",-80995,2011-12-09 09:27:00,2.08,-168469.6,Cancellation_Indicator_Negative_Value,United Kingdom

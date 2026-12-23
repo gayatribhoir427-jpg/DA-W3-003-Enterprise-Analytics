@@ -1,0 +1,17 @@
+Metric,Value,Source
+Transaction Summary customer count,5942.0,Transaction Summary
+Revenue Ranking customer count,5942.0,Revenue Ranking
+Value Segmentation customer count,5942.0,Value Segmentation
+Repeat Segmentation customer count,5942.0,Repeat Segmentation
+Purchase Frequency customer count,5942.0,Purchase Frequency
+Order Summary customer count,5878.0,Order Summary
+Retention Details customer count,5878.0,Retention Details
+RFM Segmentation customer count,5942.0,RFM Segmentation
+Transaction Summary positive sales,17374804.27,Transaction Summary
+Revenue Ranking positive sales,17374804.27,Revenue Ranking
+Value Segmentation positive sales,17374804.27,Value Segmentation
+Repeat Segmentation positive sales,17374804.27,Repeat Segmentation
+Purchase Frequency positive sales,17374804.27,Purchase Frequency
+Order details positive sales,17374786.27,Customer order value details
+Retention details positive sales,17374786.27,Customer retention risk details
+Customer-country positive sales,17374786.25,Customer country analysis

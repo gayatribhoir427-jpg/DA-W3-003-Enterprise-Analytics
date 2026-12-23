@@ -1,0 +1,57 @@
+
+PROJECT: DA-W3-003
+DATASET: Online Retail II
+
+DATA CLEANING STRATEGY
+======================
+
+1. RAW DATA
+Original workbook will remain unchanged.
+
+2. DUPLICATE RECORDS
+Investigate exact duplicate rows.
+Preserve the duplicate audit file.
+Remove confirmed exact duplicates only in the cleaned copy.
+
+3. MISSING CUSTOMER IDs
+Retain transactions for overall revenue analysis.
+Exclude unidentified customers from customer-level analysis.
+
+4. MISSING DESCRIPTIONS
+Retain records.
+Investigate whether product descriptions can be recovered
+from other records with the same StockCode.
+
+5. MISSING INVOICE
+Flag the affected record.
+Exclude it from invoice-level analysis if necessary.
+Do not automatically delete it.
+
+6. NEGATIVE QUANTITIES
+Retain and classify separately.
+Investigate cancellation and return patterns.
+
+7. ZERO PRICES
+Retain initially.
+Investigate free items and promotional transactions.
+
+8. NEGATIVE PRICES
+Flag separately.
+Investigate bad-debt adjustment records.
+Exclude from ordinary product revenue analysis.
+
+9. CANCELLATION RECORDS
+Identify using invoice prefixes and transaction quantities.
+Do not rely on only one indicator.
+
+10. REVENUE CALCULATION
+Calculate:
+Revenue = Quantity * Price
+
+Keep gross sales, returns/cancellations and net revenue
+separately where the analysis requires it.
+
+11. OUTPUT
+Save cleaned data separately.
+Keep the original workbook unchanged.
+Document every transformation.

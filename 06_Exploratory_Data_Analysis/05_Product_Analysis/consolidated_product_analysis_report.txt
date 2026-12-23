@@ -1,0 +1,286 @@
+
+=========================================================
+CONSOLIDATED PRODUCT ANALYSIS REPORT
+DA-W3-003 - ENTERPRISE ANALYTICS
+=========================================================
+
+1. OVERALL PRODUCT PERFORMANCE
+---------------------------------------------------------
+
+Total unique product codes: 5,304
+
+Total positive sales value: £20,476,634.02
+
+Product analysis positive quantity sold:
+11,205,149
+
+Cancellation indicator value:
+£-1,462,424.18
+
+Product analysis net transaction value:
+£19,014,209.84
+
+Total product transaction records:
+1,033,036
+
+
+2. OVERALL TRANSACTION RECONCILIATION
+---------------------------------------------------------
+
+Overall positive sales value:
+£20,476,634.02
+
+Cancellation indicator value:
+£-1,462,424.18
+
+Bad debt adjustment value:
+£-158,676.14
+
+Overall net transaction value:
+£18,855,533.70
+
+Zero-value transaction records:
+6,014
+
+
+3. POSITIVE QUANTITY RECONCILIATION
+---------------------------------------------------------
+
+Overall positive quantity:
+11,455,913
+
+Positive sales quantity:
+11,205,149
+
+Zero-value transaction quantity:
+250,759
+
+Positive quantity with negative value:
+5
+
+Quantity reconciliation:
+PASSED
+
+
+IMPORTANT KPI DEFINITIONS:
+
+1. Product analysis positive quantity includes only
+   transactions with positive line amounts.
+
+2. Overall positive quantity includes all records
+   where Quantity is greater than zero.
+
+3. Zero-value transaction quantities are excluded
+   from positive sales quantity.
+
+4. Bad debt adjustments are kept separate from
+   product sales performance.
+
+5. Product analysis net transaction value excludes
+   bad debt adjustments.
+
+6. Overall net transaction value includes positive
+   sales, cancellation indicators and bad debt
+   adjustments.
+
+7. Net transaction value is an analytical measure.
+   It is not confirmed accounting revenue.
+
+
+4. TOP 10 PRODUCTS BY POSITIVE SALES
+---------------------------------------------------------
+
+ Sales_Rank Product_Code                Product_Description  Positive_Sales_Value  Positive_Quantity_Sold  Cancellation_Indicator_Value  Total_Transaction_Records
+          1            M                             Manual             339599.81                  9630.0                    -422926.14                       1387
+          2        22423           REGENCY CAKESTAND 3 TIER             330590.32                 26478.0                     -16545.30                       4306
+          3          DOT                     DOTCOM POSTAGE             309854.11                  1415.0                        -10.01                       1425
+          4       85123A WHITE HANGING HEART T-LIGHT HOLDER             257724.71                 94203.0                      -9387.10                       5653
+          5       85099B            JUMBO BAG RED RETROSPOT             180569.34                 96757.0                      -2168.82                       4132
+          6        23843        PAPER CRAFT , LITTLE BIRDIE             168469.60                 80995.0                    -168469.60                          2
+          7        47566                      PARTY BUNTING             148318.28                 28200.0                      -1238.55                       2733
+          8        84879      ASSORTED COLOUR BIRD ORNAMENT             129324.49                 80082.0                       -774.07                       2870
+          9         POST                            POSTAGE             125682.42                  5363.0                     -15252.01                       2086
+         10        22086    PAPER CHAIN KIT 50'S CHRISTMAS              117760.29                 35084.0                      -1461.70                       2086
+
+
+5. TOP 10 PRODUCTS BY POSITIVE QUANTITY
+---------------------------------------------------------
+
+ Quantity_Rank Product_Code                Product_Description  Positive_Sales_Value  Positive_Quantity_Sold  Cancellation_Indicator_Value  Total_Transaction_Records
+             1        84077  WORLD WAR 2 GLIDERS ASSTD DESIGNS              24445.61                106139.0                       -361.68                       1035
+             2       85099B            JUMBO BAG RED RETROSPOT             180569.34                 96757.0                      -2168.82                       4132
+             3        21212    PACK OF 72 RETROSPOT CAKE CASES              51825.15                 94884.0                       -549.66                       3209
+             4       85123A WHITE HANGING HEART T-LIGHT HOLDER             257724.71                 94203.0                      -9387.10                       5653
+             5        22197               SMALL POPCORN HOLDER              79520.20                 88499.0                       -616.58                       2465
+             6        23843        PAPER CRAFT , LITTLE BIRDIE             168469.60                 80995.0                    -168469.60                          2
+             7        84879      ASSORTED COLOUR BIRD ORNAMENT             129324.49                 80082.0                       -774.07                       2870
+             8        23166     MEDIUM CERAMIC TOP STORAGE JAR              81700.92                 78033.0                     -77479.64                        260
+             9        17003                BROCADE RING PURSE               14766.42                 70369.0                       -215.78                        469
+            10        21977 PACK OF 60 PINK PAISLEY CAKE CASES              28081.73                 56061.0                       -117.30                       2036
+
+
+6. TOP 10 NON-OPERATIONAL PRODUCTS
+---------------------------------------------------------
+
+Product_Code                Product_Description  Positive_Sales_Value  Transaction_Records  Total_Quantity
+       22423           REGENCY CAKESTAND 3 TIER             330590.32                 3950           26478
+      85123A WHITE HANGING HEART T-LIGHT HOLDER             257724.71                 5511           94203
+      85099B        JUMBO BAG RED WHITE SPOTTY              180569.34                 4042           96757
+       23843        PAPER CRAFT , LITTLE BIRDIE             168469.60                    1           80995
+       47566                      PARTY BUNTING             148318.28                 2705           28200
+       84879      ASSORTED COLOUR BIRD ORNAMENT             129324.49                 2848           80082
+       22086    PAPER CHAIN KIT 50'S CHRISTMAS              117760.29                 2068           35084
+       23166     MEDIUM CERAMIC TOP STORAGE JAR              81700.92                  250           78033
+       79321                      CHILLI LIGHTS              80540.88                 1141           15841
+       22197            POPCORN HOLDER , SMALL               79520.20                 2366           88499
+
+
+7. PRODUCT DESCRIPTION CONSISTENCY
+---------------------------------------------------------
+
+Products with multiple descriptions:
+1190
+
+Products with a single description:
+3759
+
+Products without valid descriptions:
+355
+
+Total description variations:
+6505
+
+Missing description records:
+1331
+
+
+CONSISTENCY CATEGORY SUMMARY:
+
+   Consistency_Status  Product_Count
+   SINGLE DESCRIPTION           3759
+MULTIPLE DESCRIPTIONS           1190
+ NO VALID DESCRIPTION            355
+
+
+8. PRODUCT DESCRIPTION VARIATIONS
+---------------------------------------------------------
+
+Total description variation records:
+6505
+
+Unique product codes represented:
+4949
+
+
+9. PRIORITY PRODUCT DESCRIPTION REVIEW
+---------------------------------------------------------
+
+Priority description review records:
+48
+
+Product_Code              Description_Normalized  Description_Record_Count  Unique_Description_Count    Consistency_Status
+       20713                      JUMBO BAG OWLS                      1337                         7 MULTIPLE DESCRIPTIONS
+       20713                               FOUND                         2                         7 MULTIPLE DESCRIPTIONS
+       20713                     MARKED AS 23343                         1                         7 MULTIPLE DESCRIPTIONS
+       20713                 WRONGLY CODED 23343                         1                         7 MULTIPLE DESCRIPTIONS
+       20713                 WRONGLY CODED-23343                         1                         7 MULTIPLE DESCRIPTIONS
+       20713                WRONGLY MARKED 23343                         1                         7 MULTIPLE DESCRIPTIONS
+       20713        WRONGLY MARKED. 23343 IN BOX                         1                         7 MULTIPLE DESCRIPTIONS
+       21181        PLEASE ONE PERSON METAL SIGN                      1664                         6 MULTIPLE DESCRIPTIONS
+       21181       PLEASE ONE PERSON  METAL SIGN                       180                         6 MULTIPLE DESCRIPTIONS
+       21181                          ADJUSTMENT                         2                         6 MULTIPLE DESCRIPTIONS
+       21181                               CHECK                         1                         6 MULTIPLE DESCRIPTIONS
+       21181                              DOTCOM                         1                         6 MULTIPLE DESCRIPTIONS
+       21181                      ON CARGO ORDER                         1                         6 MULTIPLE DESCRIPTIONS
+       22423            REGENCY CAKESTAND 3 TIER                      4295                         7 MULTIPLE DESCRIPTIONS
+       22423                             DAMAGED                         3                         7 MULTIPLE DESCRIPTIONS
+       22423                             DAMAGES                         2                         7 MULTIPLE DESCRIPTIONS
+       22423                             SMASHED                         2                         7 MULTIPLE DESCRIPTIONS
+       22423               BROKEN, UNEVEN BOTTOM                         1                         7 MULTIPLE DESCRIPTIONS
+       22423                              FAULTY                         1                         7 MULTIPLE DESCRIPTIONS
+       22423                 WONKY BOTTOM/BROKEN                         1                         7 MULTIPLE DESCRIPTIONS
+       22734  SET OF 6 RIBBONS VINTAGE CHRISTMAS                       778                         7 MULTIPLE DESCRIPTIONS
+       22734                              AMAZON                         3                         7 MULTIPLE DESCRIPTIONS
+       22734                   AMAZON ADJUSTMENT                         1                         7 MULTIPLE DESCRIPTIONS
+       22734                        AMAZON SALES                         1                         7 MULTIPLE DESCRIPTIONS
+       22734                           AMENDMENT                         1                         7 MULTIPLE DESCRIPTIONS
+       22734 CARTON QNTY WAS 216 NOT 144 AS STAT                         1                         7 MULTIPLE DESCRIPTIONS
+       22734                               FOUND                         1                         7 MULTIPLE DESCRIPTIONS
+       23084                  RABBIT NIGHT LIGHT                      1032                         7 MULTIPLE DESCRIPTIONS
+       23084 ADD STOCK TO ALLOCATE ONLINE ORDERS                         1                         7 MULTIPLE DESCRIPTIONS
+       23084 ALLOCATE STOCK FOR DOTCOM ORDERS TA                         1                         7 MULTIPLE DESCRIPTIONS
+       23084                              AMAZON                         1                         7 MULTIPLE DESCRIPTIONS
+       23084            FOR ONLINE RETAIL ORDERS                         1                         7 MULTIPLE DESCRIPTIONS
+       23084                     TEMP ADJUSTMENT                         1                         7 MULTIPLE DESCRIPTIONS
+       23084                       WEBSITE FIXED                         1                         7 MULTIPLE DESCRIPTIONS
+       23843         PAPER CRAFT , LITTLE BIRDIE                         2                         1    SINGLE DESCRIPTION
+      47566B              TEA TIME PARTY BUNTING                       779                         5 MULTIPLE DESCRIPTIONS
+      47566B INCORRECTLY CREDITED C550456 SEE 47                         2                         5 MULTIPLE DESCRIPTIONS
+      47566B         CORRECT PREVIOUS ADJUSTMENT                         1                         5 MULTIPLE DESCRIPTIONS
+      47566B         REVERSE PREVIOUS ADJUSTMENT                         1                         5 MULTIPLE DESCRIPTIONS
+      47566B STOCK CREDITED FROM ROYAL YACHT INC                         1                         5 MULTIPLE DESCRIPTIONS
+      85099B             JUMBO BAG RED RETROSPOT                      3363                         3 MULTIPLE DESCRIPTIONS
+      85099B          JUMBO BAG RED WHITE SPOTTY                       550                         3 MULTIPLE DESCRIPTIONS
+      85099B             RED RETROSPOT JUMBO BAG                       218                         3 MULTIPLE DESCRIPTIONS
+      85123A  WHITE HANGING HEART T-LIGHT HOLDER                      5641                         5 MULTIPLE DESCRIPTIONS
+      85123A  CREAM HANGING HEART T-LIGHT HOLDER                         9                         5 MULTIPLE DESCRIPTIONS
+      85123A                         21733 MIXED                         1                         5 MULTIPLE DESCRIPTIONS
+      85123A                                   ?                         1                         5 MULTIPLE DESCRIPTIONS
+      85123A         WRONGLY MARKED CARTON 22804                         1                         5 MULTIPLE DESCRIPTIONS
+
+
+10. DESCRIPTION ANOMALY CLASSIFICATION
+---------------------------------------------------------
+
+Total classified variations:
+6505
+
+Review-required variations:
+376
+
+ANOMALY CATEGORY SUMMARY:
+
+                       Anomaly_Category  Description_Variations  Transaction_Records  Unique_Product_Codes
+Other Description / Not Keyword-Flagged                    6129              1029687                  4931
+          Operational / Adjustment Note                     124                 1753                   101
+                  Damage / Quality Note                     228                  239                   212
+         Possible Product-Code Mismatch                      14                   15                    10
+                 Credit / Reversal Note                      10                   11                     8
+
+
+IMPORTANT CLASSIFICATION LIMITATIONS:
+
+1. Classification uses keyword-based rules.
+
+2. A flagged description is not automatically proof
+   of an incorrect product code or data error.
+
+3. Other Description / Not Keyword-Flagged means
+   no defined anomaly keyword was detected.
+
+4. Human review is required before correcting
+   product descriptions or product codes.
+
+5. No original transaction records were modified.
+
+
+11. DATA VALIDATION RESULTS
+---------------------------------------------------------
+
+Product count reconciliation: PASSED
+Description variation reconciliation: PASSED
+Anomaly category reconciliation: PASSED
+Description transaction reconciliation: PASSED
+Top sales ranking contains 10 records: PASSED
+Top quantity ranking contains 10 records: PASSED
+Top merchandise ranking contains 10 records: PASSED
+Positive sales value reconciliation: PASSED
+Cancellation value reconciliation: PASSED
+Positive quantity reconciliation: PASSED
+Overall positive quantity reconciliation: PASSED
+Overall net transaction value reconciliation: PASSED
+
+
+=========================================================
+END OF CONSOLIDATED PRODUCT ANALYSIS REPORT
+=========================================================

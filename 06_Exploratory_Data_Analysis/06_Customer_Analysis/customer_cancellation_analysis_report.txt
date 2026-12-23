@@ -1,0 +1,62 @@
+CUSTOMER CANCELLATION BEHAVIOUR ANALYSIS REPORT
+===========================================================================
+
+DATASET OVERVIEW
+---------------------------------------------------------------------------
+Customer-linked records: 797,885
+Cancellation records: 18,390
+Customers with cancellation indicators: 2,572
+Unique cancellation invoices: 7,901
+
+CANCELLATION METRICS
+---------------------------------------------------------------------------
+Cancellation-indicator value: -£1,084,812.98
+Cancellation quantity: -472,976
+Average cancellation invoice value: £137.30
+
+CANCELLATION RATIO SEGMENTS
+---------------------------------------------------------------------------
+        Cancellation_Ratio_Segment  Total_Customers  Total_Positive_Sales  Total_Cancellation_Value  Average_Cancellation_Ratio
+         No Cancellation Indicator             3367            3156089.18                      0.00                        0.00
+Not Comparable (No Positive Sales)               61                  0.00                  61049.67                         NaN
+                        Low (0-5%)             1837           10674701.92                 177903.68                        1.72
+                  Moderate (5-10%)              299            1808518.29                 121353.45                        7.12
+                     High (10-25%)              225            1047094.30                 173048.63                       15.49
+                  Very High (>25%)              150             688400.56                 551457.55                       69.35
+
+TOP 20 CUSTOMERS BY CANCELLATION VALUE
+---------------------------------------------------------------------------
+ Customer ID  Positive_Sales_Value  Cancellation_Value_Absolute  Cancellation_to_Sales_Ratio_Percent         Cancellation_Ratio_Segment
+     16446.0             168472.50                    168478.60                           100.003621                   Very High (>25%)
+     12346.0              77556.46                     77608.20                           100.066713                   Very High (>25%)
+     15098.0              39916.50                     39267.00                            98.372853                   Very High (>25%)
+     16029.0             117763.62                     28058.15                            23.825822                      High (10-25%)
+     14063.0              22710.20                     26477.40                           116.588141                   Very High (>25%)
+     14911.0             291420.81                     25662.90                             8.806132                   Moderate (5-10%)
+     17399.0                  0.00                     25111.09                                  NaN Not Comparable (No Positive Sales)
+     15749.0              44534.30                     22998.40                            51.641993                   Very High (>25%)
+     12918.0              10953.50                     21907.00                           200.000000                   Very High (>25%)
+     12931.0              92347.34                     21047.67                            22.791853                      High (10-25%)
+     17949.0             117314.08                     19732.49                            16.820223                      High (10-25%)
+     15760.0              13916.34                     19712.21                           141.647948                   Very High (>25%)
+     14156.0             313437.62                     17374.18                             5.543106                   Moderate (5-10%)
+     17450.0             244784.25                     13393.70                             5.471635                   Moderate (5-10%)
+     14277.0              17197.61                     12901.34                            75.018215                   Very High (>25%)
+     12454.0              16679.78                     12387.07                            74.263989                   Very High (>25%)
+     12744.0              25317.06                     12158.90                            48.026509                   Very High (>25%)
+     16754.0              65500.07                     10941.89                            16.705158                      High (10-25%)
+     18102.0             580987.04                     10606.43                             1.825588                         Low (0-5%)
+     15413.0               6798.72                      9330.10                           137.233185                   Very High (>25%)
+
+DATA INTERPRETATION NOTES
+---------------------------------------------------------------------------
+1. C-prefixed invoices are treated as cancellation indicators based on the dataset's transaction classification.
+2. These records are not independently verified refunds or completed return transactions.
+3. Cancellation-to-sales ratio compares the absolute cancellation-indicator value with positive sales value.
+4. Customers with cancellation indicators but no positive sales are classified as Not Comparable (No Positive Sales).
+5. Customers with no cancellation-indicator value are classified as No Cancellation Indicator.
+6. The analysis uses customer-linked records only. Transactions with missing Customer ID are excluded.
+
+VALIDATION
+---------------------------------------------------------------------------
+Checks passed: 10/10

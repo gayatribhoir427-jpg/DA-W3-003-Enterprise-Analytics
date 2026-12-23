@@ -1,0 +1,284 @@
+
+PRODUCT DESCRIPTION ANOMALY CLASSIFICATION REPORT
+=================================================
+
+Total description variation records: 6505
+
+Total transaction records represented:
+1031705
+
+CATEGORY SUMMARY:
+
+                       Anomaly_Category  Description_Variations  Transaction_Records  Unique_Product_Codes
+Other Description / Not Keyword-Flagged                    6129              1029687                  4931
+          Operational / Adjustment Note                     124                 1753                   101
+                  Damage / Quality Note                     228                  239                   212
+         Possible Product-Code Mismatch                      14                   15                    10
+                 Credit / Reversal Note                      10                   11                     8
+
+POSSIBLE PRODUCT-CODE MISMATCHES:
+
+Product_Code          Description_Normalized  Description_Record_Count  Unique_Description_Count    Consistency_Status               Anomaly_Category  Review_Required
+       20713             WRONGLY CODED 23343                         1                         7 MULTIPLE DESCRIPTIONS Possible Product-Code Mismatch             True
+       20713             WRONGLY CODED-23343                         1                         7 MULTIPLE DESCRIPTIONS Possible Product-Code Mismatch             True
+       20713            WRONGLY MARKED 23343                         1                         7 MULTIPLE DESCRIPTIONS Possible Product-Code Mismatch             True
+       20713    WRONGLY MARKED. 23343 IN BOX                         1                         7 MULTIPLE DESCRIPTIONS Possible Product-Code Mismatch             True
+       85175               WRONGLY SOLD SETS                         1                         6 MULTIPLE DESCRIPTIONS Possible Product-Code Mismatch             True
+       23343             WRONGLY CODED 20713                         2                         5 MULTIPLE DESCRIPTIONS Possible Product-Code Mismatch             True
+       23343            20713 WRONGLY MARKED                         1                         5 MULTIPLE DESCRIPTIONS Possible Product-Code Mismatch             True
+      85123A     WRONGLY MARKED CARTON 22804                         1                         5 MULTIPLE DESCRIPTIONS Possible Product-Code Mismatch             True
+       85172            WRONGLY SOLD AS SETS                         1                         5 MULTIPLE DESCRIPTIONS Possible Product-Code Mismatch             True
+       22467    WRONGLY SOLD (22719) BARCODE                         1                         4 MULTIPLE DESCRIPTIONS Possible Product-Code Mismatch             True
+       21192                  WRONGLY MARKED                         1                         3 MULTIPLE DESCRIPTIONS Possible Product-Code Mismatch             True
+       22804 WRONGLY MRKED HAD 85123A IN BOX                         1                         3 MULTIPLE DESCRIPTIONS Possible Product-Code Mismatch             True
+      17129D        MISSING (WRONGLY CODED?)                         1                         2 MULTIPLE DESCRIPTIONS Possible Product-Code Mismatch             True
+       85103         STOCK CREDITTED WRONGLY                         1                         2 MULTIPLE DESCRIPTIONS Possible Product-Code Mismatch             True
+
+DAMAGE / QUALITY NOTES:
+
+Product_Code     Description_Normalized  Description_Record_Count  Unique_Description_Count    Consistency_Status      Anomaly_Category  Review_Required
+       22423                    DAMAGED                         3                         7 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22423                    DAMAGES                         2                         7 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22423                    SMASHED                         2                         7 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22423      BROKEN, UNEVEN BOTTOM                         1                         7 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22423                     FAULTY                         1                         7 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22423        WONKY BOTTOM/BROKEN                         1                         7 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21830                    DAMAGED                         1                         6 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21843                    DAMAGED                         2                         5 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21843                     BROKEN                         1                         5 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21843                    SMASHED                         1                         5 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      72807A                    DAMAGES                         1                         5 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21100                    DAMAGED                         1                         4 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21539                   DAMAGES?                         1                         4 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21823                    DAMAGED                         1                         4 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22785                BROKEN ZIPS                         1                         4 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22927                    DAMAGED                         1                         4 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       37327                    DAMAGES                         1                         4 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      37479P                    DAMAGES                         1                         4 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      48173C                    DAMAGED                         1                         4 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       48189                    DAMAGED                         1                         4 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      72807B                    DAMAGES                         1                         4 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      72807C                    DAMAGES                         1                         4 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       79000                    DAMAGED                         1                         4 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       79000     WET/SMASHED/UNSELLABLE                         1                         4 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      79030G                    DAMAGES                         1                         4 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      79030G              WATER DAMAGED                         1                         4 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84406B                    DAMAGED                         1                         4 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       20893                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       20893            DAMAGES/DISPLAY                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       20914                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       20984                    DAMAGED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21018                    DAMAGED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21098                   DAMAGES?                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21246                    DAMAGED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21394                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21397                    DAMAGED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21398                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21463                    DAMAGED                         2                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21463                    SMASHED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21527                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21529                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21540                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21622                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21622  POSSIBLE DAMAGES OR LOST?                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21735                    DAMAGES                         2                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21735               BROKEN GLASS                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21760                    DAMAGED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22138                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22149                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22167                    DAMAGED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22168                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22171                    DAMAGED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22607                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22667                    DAMAGED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22784                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22786                BROKEN ZIPS                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       23020                    SMASHED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       23029                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       23032                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       23071                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       23169                    SMASHED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       23462                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      35001W                     BROKEN                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      35001W                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      35611B                    DAMAGED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       37343                    DAMAGED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       37370            DAMAGES/DOTCOM?                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      37482P                    DAMAGED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       40016              DAMAGED STOCK                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      72750A                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      72802C                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      72803A                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      79030D                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       79163                    DAMAGED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84078A                DAMAGES ETC                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84249A                    DAMAGED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       84270                    DAMAGED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84801A                WET DAMAGED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       84807                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       84879                    DAMAGED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       84918                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      85034A                    DAMAGED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      85036B                DAMAGES WAX                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      85036C                DAMAGES WAX                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       85060                    DAMAGED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       85060              DAMAGED/DIRTY                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      85135C                    DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       85161                    DAMAGED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       85161            SAMPLES/DAMAGES                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       85215                    DAMAGED                         1                         3 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       10133                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      16169C                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      16245A                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       20774                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       20786                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       20787                    DAMAGED                         2                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       20799                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       20803                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       20820                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       20821                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       20825                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       20827                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       20830                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       20839                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       20840                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21007                   DAMAGES?                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21089                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21130                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21159                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21179                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21294                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21312                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21320                     BROKEN                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21351                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21421                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21424                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21450                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21532                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21545                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21643                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21652                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21654                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21761                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21781                   DAMAGES?                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21833                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       21877                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22049                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22057                    SMASHED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22058                   DAMAGED?                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22060                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22165                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22217                   DAMAGES?                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22272                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22336                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22427                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22487                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22637                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22655       DAMAGES/SHOWROOM ETC                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22700                    SMASHED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22792                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22797                    DAMAGES                         2                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       22968               WATER DAMAGE                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       23072                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       23113                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       23114                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       23115                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       23116                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       23117                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       23397                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       23427                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      35001G                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       35015                WET DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       35241                   DAMAGES?                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       35400                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      35600D                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      35816B                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      35824C                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      35824P                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      35833G                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      35915C                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       37410                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       37448                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      37487B                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      37488A                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       37503                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      47013A                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       71279                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      72038P                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      72754A                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      79030A                    SMASHED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       79164 DAMAGES/CREDITS FROM ASOS.                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      82607A                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      82607C                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84313B                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84313C                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       84352            DAMAGES/SAMPLES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       84356                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84405A                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84414B                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84563A                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84563B                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       84576                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       84578                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84597B                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       84609                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84625B                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84660A                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       84665              WATER DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       84680                   DAMAGES?                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       84691                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84709A                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84743C                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84750A                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84782A     DAMAGES, LOST BITS ETC                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84782B     DAMAGES, LOST BITS ETC                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84800L                WET DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84804A                WET DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84805A                WET DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84805B                WET DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84809B                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       84816                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       84818                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       84839                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       84865                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       84869                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84876D                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84912B                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      84932D                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       84978                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      85019C                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      85032D                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       85063                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       85065                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       85084                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       85104            ????DAMAGES????                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       85112                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      85124A                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      85132A                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      85132C                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      85136A                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      85136C                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+       85165                    DAMAGES                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      85167B                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      85230E                    DAMAGED                         1                         2 MULTIPLE DESCRIPTIONS Damage / Quality Note             True
+      35605A                    DAMAGES                         1                         1    SINGLE DESCRIPTION Damage / Quality Note             True
+       35978                    DAMAGES                         3                         1    SINGLE DESCRIPTION Damage / Quality Note             True
+      72038B                    DAMAGED                         1                         1    SINGLE DESCRIPTION Damage / Quality Note             True
+       84641                    DAMAGES                         1                         1    SINGLE DESCRIPTION Damage / Quality Note             True
+
+IMPORTANT LIMITATIONS:
+
+1. Categories are assigned using keyword-based rules.
+
+2. Classification is preliminary and requires human review.
+
+3. A description containing a keyword is not automatically
+   proof of a data error.
+
+4. Other Description / Not Keyword-Flagged means that
+   no defined anomaly keyword was detected. It does not
+   guarantee that the description is correct.
+
+5. No descriptions or transaction records were modified.
+
+6. No product codes were automatically corrected.

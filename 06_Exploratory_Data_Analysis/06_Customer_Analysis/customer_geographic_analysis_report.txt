@@ -1,0 +1,130 @@
+CUSTOMER GEOGRAPHIC DISTRIBUTION & VALUE ANALYSIS
+===========================================================================
+
+OVERALL METRICS
+---------------------------------------------------------------------------
+Valid Customer Sales Records: 779,424
+Unique Customers: 5,878
+Countries Represented: 41
+Customer-Linked Positive Sales: 17,374,786.27
+Customers Appearing in Multiple Countries: 13
+
+TOP 20 COUNTRIES BY CUSTOMER-LINKED SALES
+---------------------------------------------------------------------------
+        Country  Unique_Customers  Total_Invoices  Positive_Sales_Value  Average_Sales_Per_Customer  Sales_Contribution_Percent  Sales_Rank
+ United Kingdom              5350           33541           14389234.90                     2689.58                       82.82           1
+           EIRE                 5             567             616570.54                   123314.11                        3.55           2
+    Netherlands                22             228             554038.09                    25183.55                        3.19           3
+        Germany               107             789             425019.71                     3972.15                        2.45           4
+         France                95             614             348750.96                     3671.06                        2.01           5
+      Australia                15              95             169283.46                    11285.56                        0.97           6
+          Spain                41             154             108332.49                     2642.26                        0.62           7
+    Switzerland                22              90             100061.94                     4548.27                        0.58           8
+         Sweden                19             104              91515.82                     4816.62                        0.53           9
+        Denmark                12              43              68580.69                     5715.06                        0.39          10
+        Belgium                29             149              65387.82                     2254.75                        0.38          11
+         Norway                13              45              56322.50                     4332.50                        0.32          12
+       Portugal                24              93              55554.78                     2314.78                        0.32          13
+Channel Islands                13              55              44623.33                     3432.56                        0.26          14
+          Japan                10              33              43023.91                     4302.39                        0.25          15
+          Italy                17              65              32108.17                     1888.72                        0.18          16
+        Finland                14              57              29925.54                     2137.54                        0.17          17
+      Singapore                 1              11              25317.06                    25317.06                        0.15          18
+         Cyprus                11              37              24849.95                     2259.09                        0.14          19
+        Austria                13              45              23613.01                     1816.39                        0.14          20
+
+TOP 10 COUNTRIES BY CUSTOMER COUNT
+---------------------------------------------------------------------------
+       Country  Unique_Customers  Positive_Sales_Value
+United Kingdom              5350           14389234.90
+       Germany               107             425019.71
+        France                95             348750.96
+         Spain                41             108332.49
+       Belgium                29              65387.82
+      Portugal                24              55554.78
+   Netherlands                22             554038.09
+   Switzerland                22             100061.94
+        Sweden                19              91515.82
+         Italy                17              32108.17
+
+TOP 10 COUNTRIES BY AVERAGE CUSTOMER VALUE
+---------------------------------------------------------------------------
+        Country  Unique_Customers  Positive_Sales_Value  Average_Sales_Per_Customer
+    Netherlands                22             554038.09                    25183.55
+      Australia                15             169283.46                    11285.56
+        Denmark                12              68580.69                     5715.06
+         Sweden                19              91515.82                     4816.62
+    Switzerland                22             100061.94                     4548.27
+         Norway                13              56322.50                     4332.50
+          Japan                10              43023.91                     4302.39
+        Germany               107             425019.71                     3972.15
+         France                95             348750.96                     3671.06
+Channel Islands                13              44623.33                     3432.56
+
+COMPLETE COUNTRY SUMMARY
+---------------------------------------------------------------------------
+             Country  Unique_Customers  Customer_Country_Combinations  Total_Invoices  Total_Purchase_Records  Positive_Sales_Value  Average_Sales_Per_Customer  Average_Invoices_Per_Customer  Sales_Contribution_Percent  Customer_Contribution_Percent  Sales_Rank  Customer_Count_Rank  Average_Customer_Value_Rank
+      United Kingdom              5350                           5350           33541                  700388           14389234.90                     2689.58                           6.27                       82.82                          91.02           1                    1                           18
+                EIRE                 5                              5             567                   15565             616570.54                   123314.11                         113.40                        3.55                           0.09           2                   22                            1
+         Netherlands                22                             22             228                    5085             554038.09                    25183.55                          10.36                        3.19                           0.37           3                    7                            3
+             Germany               107                            107             789                   16432             425019.71                     3972.15                           7.37                        2.45                           1.82           4                    2                           13
+              France                95                             95             614                   13510             348750.96                     3671.06                           6.46                        2.01                           1.62           5                    3                           15
+           Australia                15                             15              95                    1789             169283.46                    11285.56                           6.33                        0.97                           0.26           6                   11                            4
+               Spain                41                             41             154                    3662             108332.49                     2642.26                           3.76                        0.62                           0.70           7                    4                           19
+         Switzerland                22                             22              90                    3005             100061.94                     4548.27                           4.09                        0.58                           0.37           8                    7                            9
+              Sweden                19                             19             104                    1317              91515.82                     4816.62                           5.47                        0.53                           0.32           9                    9                            8
+             Denmark                12                             12              43                     778              68580.69                     5715.06                           3.58                        0.39                           0.20          10                   16                            5
+             Belgium                29                             29             149                    3055              65387.82                     2254.75                           5.14                        0.38                           0.49          11                    5                           24
+              Norway                13                             13              45                    1289              56322.50                     4332.50                           3.46                        0.32                           0.22          12                   13                           10
+            Portugal                24                             24              93                    2356              55554.78                     2314.78                           3.88                        0.32                           0.41          13                    6                           21
+     Channel Islands                13                             13              55                    1551              44623.33                     3432.56                           4.23                        0.26                           0.22          14                   13                           16
+               Japan                10                             10              33                     468              43023.91                     4302.39                           3.30                        0.25                           0.17          15                   18                           11
+               Italy                17                             17              65                    1442              32108.17                     1888.72                           3.82                        0.18                           0.29          16                   10                           26
+             Finland                14                             14              57                    1032              29925.54                     2137.54                           4.07                        0.17                           0.24          17                   12                           25
+           Singapore                 1                              1              11                     339              25317.06                    25317.06                          11.00                        0.15                           0.02          18                   32                            2
+              Cyprus                11                             11              37                    1136              24849.95                     2259.09                           3.36                        0.14                           0.19          19                   17                           23
+             Austria                13                             13              45                     922              23613.01                     1816.39                           3.46                        0.14                           0.22          20                   13                           27
+              Greece                 5                              5              18                     657              19096.19                     3819.24                           3.60                        0.11                           0.09          21                   22                           14
+              Poland                 6                              6              28                     504              10654.29                     1775.72                           4.67                        0.06                           0.10          22                   20                           28
+              Israel                 4                              4               7                     319              10415.24                     2603.81                           1.75                        0.06                           0.07          23                   25                           20
+United Arab Emirates                 4                              4              11                     383               9202.69                     2300.67                           2.75                        0.05                           0.07          24                   25                           22
+         Unspecified                 6                              6              16                     518               8607.35                     1434.56                           2.67                        0.05                           0.10          25                   20                           30
+                 USA                 9                              9              20                     409               8366.86                      929.65                           2.22                        0.05                           0.15          26                   19                           34
+               Malta                 2                              2               9                     282               8099.09                     4049.54                           4.50                        0.05                           0.03          27                   27                           12
+             Iceland                 1                              1               8                     222               4921.53                     4921.53                           8.00                        0.03                           0.02          28                   32                            6
+           Lithuania                 1                              1               6                     154               4892.68                     4892.68                           6.00                        0.03                           0.02          29                   32                            7
+              Canada                 5                              5               8                     228               4883.04                      976.61                           1.60                        0.03                           0.09          30                   22                           32
+            Thailand                 1                              1               2                      76               3070.54                     3070.54                           2.00                        0.02                           0.02          31                   32                           17
+                 RSA                 2                              2               2                     122               1933.74                      966.87                           1.00                        0.01                           0.03          32                   27                           33
+             Lebanon                 1                              1               1                      45               1693.88                     1693.88                           1.00                        0.01                           0.02          33                   32                           29
+              Brazil                 2                              2               2                      94               1411.87                      705.94                           1.00                        0.01                           0.03          34                   27                           36
+             Bahrain                 2                              2               4                      59               1354.37                      677.18                           2.00                        0.01                           0.03          35                   27                           37
+  European Community                 1                              1               4                      60               1300.25                     1300.25                           4.00                        0.01                           0.02          36                   32                           31
+               Korea                 2                              2               2                      53               1118.51                      559.26                           1.00                        0.01                           0.03          37                   27                           38
+      Czech Republic                 1                              1               2                      25                826.74                      826.74                           2.00                        0.00                           0.02          38                   32                           35
+         West Indies                 1                              1               1                      54                536.41                      536.41                           1.00                        0.00                           0.02          39                   32                           39
+        Saudi Arabia                 1                              1               1                       9                145.92                      145.92                           1.00                        0.00                           0.02          40                   32                           40
+             Nigeria                 1                              1               2                      30                140.39                      140.39                           2.00                        0.00                           0.02          41                   32                           41
+
+VALIDATION RESULTS
+---------------------------------------------------------------------------
+PASS: No missing customer IDs
+PASS: No missing country values
+PASS: Customer-country combinations are unique
+PASS: Country sales reconcile with customer-country sales
+PASS: Customer-country sales reconcile with filtered records
+PASS: Country invoice totals reconcile
+PASS: Country customer counts are positive
+PASS: Sales contribution totals approximately 100 percent
+PASS: No negative positive-sales country totals
+PASS: Top 20 output contains no more than 20 countries
+
+METHODOLOGY AND LIMITATIONS
+---------------------------------------------------------------------------
+Only known customer IDs, valid invoices, valid dates, valid country values, and Standard_Positive_Value transactions are included.
+Customer-linked positive sales are calculated using Line_Amount.
+Country-level customer counts are distinct within each country. A customer appearing in multiple countries may be counted in more than one country.
+Average sales per customer is calculated as country positive sales divided by distinct customers in that country.
+Average customer value rankings exclude countries with fewer than 10 customers.
+Country is based on the transaction dataset's recorded country field and should not automatically be treated as verified customer residence.
+The analysis is historical and does not establish current geographic demand or future sales potential.

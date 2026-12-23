@@ -1,0 +1,124 @@
+CUSTOMER COHORT ANALYSIS REPORT
+===========================================================================
+
+Total Cohorts: 25
+Total Customers: 5,878
+Valid Purchase Records: 779,424
+Distinct Customer-Invoice Combinations: 36,969
+
+COHORT METHODOLOGY
+---------------------------------------------------------------------------
+Customers are assigned to the month of their first valid positive-value purchase.
+Only known customer IDs, valid invoices, valid dates, and Standard_Positive_Value transactions are included.
+Each customer-invoice combination is counted once.
+Cohort Index 0 represents the first purchase month.
+Retention percentage = active customers in a period / original cohort size * 100.
+
+COHORT CUSTOMER SIZES
+---------------------------------------------------------------------------
+Cohort_Month  Cohort_Customers
+     2009-12               955
+     2010-01               383
+     2010-02               374
+     2010-03               443
+     2010-04               294
+     2010-05               254
+     2010-06               270
+     2010-07               186
+     2010-08               162
+     2010-09               243
+     2010-10               377
+     2010-11               325
+     2010-12                76
+     2011-01                71
+     2011-02               124
+     2011-03               179
+     2011-04               106
+     2011-05               111
+     2011-06               108
+     2011-07               102
+     2011-08               106
+     2011-09               189
+     2011-10               221
+     2011-11               191
+     2011-12                28
+
+RETENTION COUNT MATRIX
+---------------------------------------------------------------------------
+Cohort_Index     0      1      2      3      4      5      6      7      8      9      10     11     12     13     14     15     16     17     18     19     20     21     22     23     24
+Cohort_Month                                                                                                                                                                               
+2009-12       955.0  337.0  319.0  406.0  363.0  343.0  360.0  327.0  321.0  346.0  403.0  473.0  359.0  270.0  233.0  289.0  251.0  289.0  270.0  248.0  244.0  301.0  291.0  389.0  188.0
+2010-01       383.0   79.0  119.0  117.0  101.0  115.0   99.0   88.0  107.0  122.0  116.0   66.0   85.0   68.0   72.0   58.0   90.0   76.0   71.0   75.0   93.0   74.0   94.0   22.0    NaN
+2010-02       374.0   89.0   84.0  109.0   92.0   75.0   72.0  107.0   95.0  103.0   43.0   47.0   57.0   65.0   46.0   75.0   60.0   61.0   54.0   86.0   86.0   61.0   22.0    NaN    NaN
+2010-03       443.0   84.0  102.0  107.0  103.0   90.0  109.0  134.0  122.0   48.0   51.0   63.0   89.0   72.0   89.0   75.0   77.0   69.0   78.0   89.0   94.0   35.0    NaN    NaN    NaN
+2010-04       294.0   57.0   57.0   48.0   54.0   66.0   81.0   77.0   31.0   32.0   22.0   41.0   41.0   46.0   46.0   46.0   41.0   44.0   53.0   66.0   17.0    NaN    NaN    NaN    NaN
+2010-05       254.0   40.0   43.0   44.0   45.0   65.0   54.0   32.0   15.0   21.0   29.0   34.0   39.0   39.0   25.0   32.0   35.0   42.0   39.0   12.0    NaN    NaN    NaN    NaN    NaN
+2010-06       270.0   47.0   51.0   55.0   62.0   77.0   34.0   24.0   22.0   32.0   29.0   37.0   40.0   33.0   30.0   33.0   36.0   55.0   14.0    NaN    NaN    NaN    NaN    NaN    NaN
+2010-07       186.0   29.0   34.0   55.0   54.0   26.0   21.0   27.0   27.0   21.0   25.0   27.0   25.0   25.0   36.0   32.0   44.0   15.0    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2010-08       162.0   33.0   48.0   52.0   28.0   19.0   16.0   20.0   22.0   21.0   21.0   20.0   25.0   30.0   29.0   32.0   11.0    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2010-09       243.0   55.0   57.0   30.0   22.0   25.0   33.0   24.0   31.0   32.0   28.0   24.0   53.0   40.0   39.0   13.0    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2010-10       377.0   97.0   55.0   47.0   33.0   31.0   49.0   52.0   40.0   35.0   40.0   49.0   72.0   87.0   26.0    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2010-11       325.0   57.0   30.0   31.0   25.0   28.0   42.0   32.0   28.0   29.0   36.0   47.0   83.0   20.0    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2010-12        76.0    7.0    4.0    7.0    9.0    5.0    4.0    7.0    4.0    2.0    7.0   15.0    2.0    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-01        71.0   12.0   15.0   14.0   15.0   11.0   11.0    9.0    8.0   15.0   18.0    8.0    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-02       124.0   20.0   19.0   23.0   27.0   19.0   19.0   18.0   18.0   22.0    7.0    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-03       179.0   33.0   39.0   36.0   40.0   27.0   37.0   36.0   43.0   17.0    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-04       106.0   27.0   21.0   21.0   19.0   25.0   19.0   27.0   12.0    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-05       111.0   26.0   27.0   18.0   24.0   23.0   29.0   13.0    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-06       108.0   25.0   23.0   29.0   22.0   31.0    9.0    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-07       102.0   22.0   31.0   28.0   35.0   16.0    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-08       106.0   29.0   33.0   28.0   18.0    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-09       189.0   51.0   71.0   28.0    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-10       221.0   71.0   35.0    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-11       191.0   27.0    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-12        28.0    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+
+RETENTION PERCENTAGE MATRIX
+---------------------------------------------------------------------------
+Cohort_Index     0      1      2      3      4      5      6      7      8      9      10     11     12     13     14     15     16     17     18     19     20     21     22     23     24
+Cohort_Month                                                                                                                                                                               
+2009-12       100.0  35.29  33.40  42.51  38.01  35.92  37.70  34.24  33.61  36.23  42.20  49.53  37.59  28.27  24.40  30.26  26.28  30.26  28.27  25.97  25.55  31.52  30.47  40.73  19.69
+2010-01       100.0  20.63  31.07  30.55  26.37  30.03  25.85  22.98  27.94  31.85  30.29  17.23  22.19  17.75  18.80  15.14  23.50  19.84  18.54  19.58  24.28  19.32  24.54   5.74    NaN
+2010-02       100.0  23.80  22.46  29.14  24.60  20.05  19.25  28.61  25.40  27.54  11.50  12.57  15.24  17.38  12.30  20.05  16.04  16.31  14.44  22.99  22.99  16.31   5.88    NaN    NaN
+2010-03       100.0  18.96  23.02  24.15  23.25  20.32  24.60  30.25  27.54  10.84  11.51  14.22  20.09  16.25  20.09  16.93  17.38  15.58  17.61  20.09  21.22   7.90    NaN    NaN    NaN
+2010-04       100.0  19.39  19.39  16.33  18.37  22.45  27.55  26.19  10.54  10.88   7.48  13.95  13.95  15.65  15.65  15.65  13.95  14.97  18.03  22.45   5.78    NaN    NaN    NaN    NaN
+2010-05       100.0  15.75  16.93  17.32  17.72  25.59  21.26  12.60   5.91   8.27  11.42  13.39  15.35  15.35   9.84  12.60  13.78  16.54  15.35   4.72    NaN    NaN    NaN    NaN    NaN
+2010-06       100.0  17.41  18.89  20.37  22.96  28.52  12.59   8.89   8.15  11.85  10.74  13.70  14.81  12.22  11.11  12.22  13.33  20.37   5.19    NaN    NaN    NaN    NaN    NaN    NaN
+2010-07       100.0  15.59  18.28  29.57  29.03  13.98  11.29  14.52  14.52  11.29  13.44  14.52  13.44  13.44  19.35  17.20  23.66   8.06    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2010-08       100.0  20.37  29.63  32.10  17.28  11.73   9.88  12.35  13.58  12.96  12.96  12.35  15.43  18.52  17.90  19.75   6.79    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2010-09       100.0  22.63  23.46  12.35   9.05  10.29  13.58   9.88  12.76  13.17  11.52   9.88  21.81  16.46  16.05   5.35    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2010-10       100.0  25.73  14.59  12.47   8.75   8.22  13.00  13.79  10.61   9.28  10.61  13.00  19.10  23.08   6.90    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2010-11       100.0  17.54   9.23   9.54   7.69   8.62  12.92   9.85   8.62   8.92  11.08  14.46  25.54   6.15    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2010-12       100.0   9.21   5.26   9.21  11.84   6.58   5.26   9.21   5.26   2.63   9.21  19.74   2.63    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-01       100.0  16.90  21.13  19.72  21.13  15.49  15.49  12.68  11.27  21.13  25.35  11.27    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-02       100.0  16.13  15.32  18.55  21.77  15.32  15.32  14.52  14.52  17.74   5.65    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-03       100.0  18.44  21.79  20.11  22.35  15.08  20.67  20.11  24.02   9.50    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-04       100.0  25.47  19.81  19.81  17.92  23.58  17.92  25.47  11.32    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-05       100.0  23.42  24.32  16.22  21.62  20.72  26.13  11.71    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-06       100.0  23.15  21.30  26.85  20.37  28.70   8.33    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-07       100.0  21.57  30.39  27.45  34.31  15.69    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-08       100.0  27.36  31.13  26.42  16.98    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-09       100.0  26.98  37.57  14.81    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-10       100.0  32.13  15.84    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-11       100.0  14.14    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+2011-12       100.0    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN
+
+VALIDATION RESULTS
+---------------------------------------------------------------------------
+PASS: All customers have a cohort month
+PASS: One cohort per customer
+PASS: No negative cohort indexes
+PASS: Every cohort has customers
+PASS: Cohort month retention equals 100%
+PASS: Retention percentages between 0 and 100
+PASS: Cohort sizes reconcile
+PASS: First month counts match cohort sizes
+PASS: Future unobserved periods remain blank
+PASS: Active customer counts do not exceed cohort size
+
+IMPORTANT INTERPRETATION NOTES
+---------------------------------------------------------------------------
+The dataset ends on 2011-12-09. Future periods outside the observation window are left blank.
+A zero represents an observed month with no returning customers; a blank represents an unobserved future month.
+Cohort retention measures repeat purchasing, not proof of customer satisfaction or future retention.
+Historical cohort results should not be interpreted as current customer behaviour.

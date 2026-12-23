@@ -1,0 +1,30 @@
+
+ONLINE RETAIL II - DATA QUALITY AUDIT
+=====================================
+
+Total records: 1067371
+Total columns: 8
+
+Missing Invoice: 1
+Missing Description: 4382
+Missing Customer ID: 243007
+
+Duplicate occurrences: 34335
+Rows involved in duplicate groups: 67242
+
+Negative quantity records: 22950
+Zero price records: 6202
+Negative price records: 5
+
+Cancellation invoice records: 19494
+
+Negative quantities with C-prefixed invoice: 19493
+Negative quantities without C-prefixed invoice: 3457
+C-prefixed invoices with positive quantity: 1
+
+Date range:
+2009-12-01 07:45:00 to 2011-12-09 12:50:00
+
+IMPORTANT:
+No records have been deleted or changed.
+All flagged records are saved for investigation.

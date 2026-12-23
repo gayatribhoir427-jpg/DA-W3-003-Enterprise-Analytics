@@ -1,0 +1,20 @@
+
+DESCRIPTION RECOVERY REPORT
+===========================
+
+Original deduplicated rows: 1033036
+Missing descriptions before recovery: 4275
+Descriptions recovered: 2974
+Missing descriptions after recovery: 1301
+
+Recovery rule:
+Descriptions were filled only when a StockCode had exactly
+one distinct known description in the dataset.
+
+Audit file:
+C:\Users\gayat\OneDrive\Documents\Desktop\DA-W3-003_Enterprise_Analytics\06_Exploratory_Data_Analysis\02_Data_Cleaning\recovered_descriptions_audit.csv
+
+Cleaned output:
+C:\Users\gayat\OneDrive\Documents\Desktop\DA-W3-003_Enterprise_Analytics\02_Cleaned_Datasets\online_retail_II_description_recovered.csv
+
+Original raw workbook and deduplicated dataset were not modified.

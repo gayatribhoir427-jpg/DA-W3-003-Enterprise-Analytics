@@ -1,0 +1,57 @@
+
+FINAL DATA QUALITY VALIDATION
+=============================
+
+Dataset rows: 1033036
+Dataset columns: 14
+
+Missing values:
+Invoice                            1
+StockCode                          0
+Description                     1301
+Quantity                           0
+InvoiceDate                        0
+Price                              0
+Customer ID                   235151
+Country                            0
+Source_Sheet                       0
+Description_Quality_Status         0
+Invoice_Quality_Status             0
+Zero_Price_Status                  0
+Price_Quality_Status               0
+Quantity_Quality_Status            0
+
+Exact duplicates across original eight columns:
+0
+
+Quantity classification:
+Quantity_Quality_Status
+Non_Negative_Quantity                         1010540
+C_Prefixed_Negative_Quantity                    19103
+Other_Invoice_Zero_Price_Negative_Quantity       3393
+
+Price classification:
+Price_Quality_Status
+Non_Negative_Price     1033031
+Bad_Debt_Adjustment          5
+
+Zero-price classification:
+Zero_Price_Status
+Non_Zero_Price                          1027022
+Zero_Price_Other                           4078
+Zero_Price_Missing_Description             1301
+Zero_Price_Operational_or_Adjustment        635
+
+Invoice classification:
+Invoice_Quality_Status
+Available          1033035
+Missing_Invoice          1
+
+Description classification:
+Description_Quality_Status
+Available                         1031735
+Missing_Description_Zero_Price       1301
+
+Negative prices: 5
+Zero prices: 6014
+Negative quantities: 22496

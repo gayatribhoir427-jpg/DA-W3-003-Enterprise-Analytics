@@ -1,0 +1,28 @@
+
+BUSINESS-READY MASTER DATASET VALIDATION
+========================================
+
+Total records: 1033036
+Total columns: 30
+
+Missing required columns:
+[]
+
+Missing values in key fields:
+InvoiceDate    0
+Quantity       0
+Price          0
+Line_Amount    0
+Country        0
+
+Transaction classification:
+Transaction_Value_Status
+Standard_Positive_Value                  1007914
+Cancellation_Indicator_Negative_Value      19103
+Zero_Value_Transaction                      6014
+Bad_Debt_Adjustment_Negative_Value             5
+
+Total line amount:
+18855533.70
+
+No records were deleted in this preparation step.

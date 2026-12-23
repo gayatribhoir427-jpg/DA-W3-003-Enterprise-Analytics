@@ -1,0 +1,60 @@
+CUSTOMER RETENTION AND POTENTIAL CHURN RISK ANALYSIS
+===========================================================================
+
+1. ANALYSIS SCOPE
+Qualifying positive sales records: 779,424
+Customer-invoice combinations: 36,969
+Customers analysed: 5,878
+Reference date: 2011-12-09
+
+2. PURCHASE CADENCE METHODOLOGY
+Purchase intervals are calculated between distinct calendar
+purchase dates rather than individual invoice timestamps.
+Multiple invoices on the same calendar date count as one
+purchase date for cadence estimation.
+Expected purchase interval is the median of the observed
+intervals between distinct purchase dates.
+
+3. RETENTION CLASSIFICATION
+On Track: Recency is at most one expected purchase interval.
+Watch: Recency is greater than one and at most two intervals.
+At Risk: Recency is greater than two and at most three intervals.
+High Risk: Recency is greater than three expected intervals.
+Single-purchase customers are kept separate.
+Customers without enough distinct purchase dates to calculate
+cadence are classified as Insufficient Cadence History.
+
+4. RETENTION STATUS RESULTS
+On Track: 2,379 customers
+Watch: 586 customers
+At Risk: 302 customers
+High Risk: 922 customers
+Single-Purchase Customer: 1,623 customers
+Insufficient Cadence History: 66 customers
+
+5. POTENTIAL CHURN RISK
+At Risk customers: 302
+High Risk customers: 922
+Combined potential risk customers: 1,224
+Potential risk customer sales: £3,166,630.23
+
+6. CADENCE QUALITY CHECK
+Customers with expected intervals at or below one day: 11
+
+7. IMPORTANT DATA LIMITATIONS
+This analysis identifies historical behavioural risk indicators.
+It does not establish confirmed churn or predict future behaviour.
+The dataset ends on 9 December 2011, so later customer activity
+cannot be observed.
+Purchase cadence may be affected by the limited observation period
+and historical purchasing patterns.
+Same-day invoices are consolidated into one purchase date for
+cadence estimation, but remain separate invoices in sales totals.
+
+8. BUSINESS INTERPRETATION
+Customers classified as At Risk or High Risk may warrant further
+review based on historical purchase cadence and recency.
+Prioritize outreach using customer value and business context.
+Do not treat the classifications as confirmed churn.
+
+END OF REPORT

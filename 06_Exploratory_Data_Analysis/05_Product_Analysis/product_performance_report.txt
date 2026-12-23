@@ -1,0 +1,30 @@
+
+PRODUCT PERFORMANCE ANALYSIS REPORT
+===================================
+
+Total unique products: 5304
+
+Top product by positive sales:
+Manual
+
+Top product positive sales value:
+339599.81
+
+Top product by positive quantity:
+WORLD WAR 2 GLIDERS ASSTD DESIGNS
+
+Top product positive quantity:
+106139.0
+
+Total positive sales value across products:
+20476634.02
+
+Total positive quantity across products:
+11205149.0
+
+Note:
+Positive sales and quantity exclude cancellation-indicator,
+zero-value and bad-debt adjustment records.
+
+Cancellation-indicator values are not independently
+verified returns or refunds.

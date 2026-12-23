@@ -1,0 +1,6 @@
+Purchase_Interval_Segment,Purchase_Intervals,Unique_Customers,Average_Interval_Days,Median_Interval_Days,Interval_Share_Percent
+Within 7 Days,7867,1690,1.96,0.77,25.3
+8-30 Days,9306,2104,17.17,16.13,29.93
+31-90 Days,8622,2717,52.35,48.99,27.73
+91-180 Days,3321,2087,125.2,120.99,10.68
+More Than 180 Days,1975,1740,285.89,259.8,6.35

@@ -1,0 +1,66 @@
+
+PRODUCT ANOMALY INVESTIGATION REPORT
+====================================
+
+Total dataset records: 1033036
+
+Products investigated: 8
+
+Selected transaction records: 20026
+
+Transactions with absolute quantity >= 10,000:
+2
+
+PRODUCT-LEVEL SUMMARY:
+Product_Code                Product_Description  Transaction_Records  Positive_Quantity_Records  Negative_Quantity_Records  Maximum_Quantity  Minimum_Quantity  Total_Quantity  Positive_Sales_Records  Positive_Sales_Value  Cancellation_Indicator_Records  Cancellation_Indicator_Value
+           M                             Manual                 1387                        854                        533              1600             -1350            4193                     847             339599.81                             533                    -422926.14
+       22423           REGENCY CAKESTAND 3 TIER                 4306                       3954                        352               360              -150           24696                    3950             330590.32                             341                     -16545.30
+         DOT                     DOTCOM POSTAGE                 1425                       1422                          3              1000                -1            2917                    1415             309854.11                               3                        -10.01
+      85123A WHITE HANGING HEART T-LIGHT HOLDER                 5653                       5517                        136              4000             -1930           94123                    5511             257724.71                             134                      -9387.10
+      85099B            JUMBO BAG RED RETROSPOT                 4132                       4047                         85              1200             -1400           94151                    4042             180569.34                              84                      -2168.82
+       23843        PAPER CRAFT , LITTLE BIRDIE                    2                          1                          1             80995            -80995               0                       1             168469.60                               1                    -168469.60
+        POST                            POSTAGE                 2086                       1858                        228              1000               -16           10011                    1851             125682.42                             228                     -15252.01
+       84077  WORLD WAR 2 GLIDERS ASSTD DESIGNS                 1035                       1024                         11              4800              -960          104546                    1022              24445.61                              11                       -361.68
+
+TRANSACTION CLASSIFICATION BREAKDOWN:
+Transaction_Value_Status  Cancellation_Indicator_Negative_Value  Standard_Positive_Value  Zero_Value_Transaction
+Product_Code                                                                                                    
+22423                                                       341                     3950                      15
+23843                                                         1                        1                       0
+84077                                                        11                     1022                       2
+85099B                                                       84                     4042                       6
+85123A                                                      134                     5511                       8
+DOT                                                           3                     1415                       7
+M                                                           533                      847                       7
+POST                                                        228                     1851                       7
+
+INDEPENDENT AGGREGATION VERIFICATION:
+
+Direct positive sales total: 1736935.92
+Summary positive sales total: 1736935.92
+
+Direct cancellation total: -635120.66
+Summary cancellation total: -635120.66
+
+Positive sales validation: PASS
+Cancellation validation: PASS
+
+IMPORTANT NOTES:
+
+1. Large quantities are flagged for investigation,
+   not automatically classified as errors.
+
+2. Service and operational entries require
+   business-context verification.
+
+3. Cancellation-indicator records are not
+   independently verified refunds or returns.
+
+4. No transaction records were modified or removed.
+
+5. Positive sales include only Standard_Positive_Value records.
+
+6. Cancellation-indicator values are calculated separately.
+
+7. Aggregation totals are independently verified
+   against the selected transaction records.

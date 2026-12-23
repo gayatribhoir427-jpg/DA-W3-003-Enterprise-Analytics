@@ -1,0 +1,60 @@
+
+NEGATIVE-QUANTITY INVESTIGATION
+===============================
+
+Total dataset records: 1033036
+Negative-quantity records: 22496
+
+Invoice classification:
+Invoice_Type
+C_Prefixed_Invoice    19103
+Other_Invoice          3393
+
+Missing Customer IDs: 4106
+Missing descriptions: 746
+
+Price classification:
+Price
+0.00    3393
+1.25    1593
+2.95    1372
+1.65    1280
+4.95    1163
+0.85     935
+3.75     817
+2.55     777
+9.95     649
+2.10     616
+
+Top descriptions:
+Description
+Manual                                533
+REGENCY CAKESTAND 3 TIER              341
+POSTAGE                               228
+BAKING SET 9 PIECE RETROSPOT          209
+STRAWBERRY CERAMIC TRINKET BOX        181
+Discount                              168
+WHITE HANGING HEART T-LIGHT HOLDER    134
+WHITE CHERRY LIGHTS                   121
+check                                 121
+RED RETROSPOT CAKE STAND              107
+SAMPLES                                98
+JAM MAKING SET WITH JARS               87
+PINK CHERRY LIGHTS                     86
+WOOD 2 DRAWER CABINET WHITE FINISH     85
+damages                                83
+?                                      82
+damaged                                78
+SWEETHEART CERAMIC TRINKET BOX         75
+SET OF 3 CAKE TINS PANTRY DESIGN       75
+CERAMIC CAKE STAND + HANGING CAKES     74
+
+Quantity summary:
+count    22496.000000
+mean       -46.503112
+std        793.655597
+min     -80995.000000
+25%        -11.000000
+50%         -2.000000
+75%         -1.000000
+max         -1.000000

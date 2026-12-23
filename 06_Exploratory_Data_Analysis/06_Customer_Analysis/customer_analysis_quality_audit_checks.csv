@@ -1,0 +1,36 @@
+Check,Status,Details
+Transaction Summary has unique customer records,PASS,"Rows: 5,942; Unique IDs: 5,942; Duplicates: 0; Missing IDs: 0"
+Revenue Ranking has unique customer records,PASS,"Rows: 5,942; Unique IDs: 5,942; Duplicates: 0; Missing IDs: 0"
+Value Segmentation has unique customer records,PASS,"Rows: 5,942; Unique IDs: 5,942; Duplicates: 0; Missing IDs: 0"
+Repeat Segmentation has unique customer records,PASS,"Rows: 5,942; Unique IDs: 5,942; Duplicates: 0; Missing IDs: 0"
+Purchase Frequency has unique customer records,PASS,"Rows: 5,942; Unique IDs: 5,942; Duplicates: 0; Missing IDs: 0"
+Order Summary has unique customer records,PASS,"Rows: 5,878; Unique IDs: 5,878; Duplicates: 0; Missing IDs: 0"
+Retention Details has unique customer records,PASS,"Rows: 5,878; Unique IDs: 5,878; Duplicates: 0; Missing IDs: 0"
+RFM Segmentation has unique customer records,PASS,"Rows: 5,942; Unique IDs: 5,942; Duplicates: 0; Missing IDs: 0"
+Core customer datasets have matching customer populations,PASS,"Compared transaction, revenue, value, repeat and frequency datasets."
+Transaction summary vs revenue ranking customer IDs,PASS,"First dataset: 5,942 IDs; Second dataset: 5,942 IDs; Only in first: 0; Only in second: 0"
+Transaction summary vs value segmentation customer IDs,PASS,"First dataset: 5,942 IDs; Second dataset: 5,942 IDs; Only in first: 0; Only in second: 0"
+Transaction summary vs repeat segmentation customer IDs,PASS,"First dataset: 5,942 IDs; Second dataset: 5,942 IDs; Only in first: 0; Only in second: 0"
+Transaction summary vs purchase frequency customer IDs,PASS,"First dataset: 5,942 IDs; Second dataset: 5,942 IDs; Only in first: 0; Only in second: 0"
+Transaction Summary positive sales reconcile with transaction summary,PASS,Difference: £0.00
+Revenue Ranking positive sales reconcile with transaction summary,PASS,Difference: £0.00
+Value Segmentation positive sales reconcile with transaction summary,PASS,Difference: £0.00
+Repeat Segmentation positive sales reconcile with transaction summary,PASS,Difference: £0.00
+Purchase Frequency positive sales reconcile with transaction summary,PASS,Difference: £0.00
+Order details vs order summary sales,PASS,Difference: £0.00
+Order details vs retention details sales,PASS,Difference: £0.00
+Retention status customer counts match detailed records,PASS,"Detailed customers: 5,878; Summary customers: 5,878"
+Retention status sales match detailed records,PASS,Compared positive sales for every retention status.
+Retention value analysis matches retention details,PASS,Compared customer counts and sales by retention status.
+Potential churn file contains exactly At Risk and High Risk customers,PASS,"Expected: 1,224; Actual: 1,224; Missing: 0; Unexpected: 0"
+Potential churn file contains no duplicate customers,PASS,Duplicate rows: 0
+Potential churn file contains only At Risk and High Risk statuses,PASS,"Statuses: ['At Risk', 'High Risk']"
+Expected purchase intervals are positive,PASS,"Valid cadence records: 4,189; Minimum interval: 1.0"
+Purchase frequency summary customer count matches detail,PASS,"Summary: 5,942; Detail: 5,942"
+Purchase frequency summary sales match detail,PASS,Difference: £0.00
+RFM segment summary customer count matches detail,PASS,"Summary: 5,942; Detail: 5,942"
+RFM scores are within expected range,PASS,"R, F and M scores should each be between 1 and 5."
+Cohort sizes match qualifying customer population,PASS,"Cohort customers: 5,878; Retention customers: 5,878"
+Geographic summary sales match customer-country details,PASS,Difference: £0.00
+Cancellation summary customers exist in cancellation comparison,PASS,"Cancellation customers: 2,572; Comparison customers: 5,939; Missing: 0"
+Cancellation absolute values are non-negative,PASS,Checked cancellation absolute value column.

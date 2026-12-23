@@ -1,0 +1,60 @@
+
+GEOGRAPHIC FEATURE REPORT
+=========================
+
+Total records: 1033036
+
+Missing country values:
+0
+
+Blank country values:
+0
+
+Unique countries:
+43
+
+Country transaction summary:
+             Country  Transaction_Records
+      United Kingdom               948321
+                EIRE                17667
+             Germany                17339
+              France                14025
+         Netherlands                 5137
+               Spain                 3754
+         Switzerland                 3175
+             Belgium                 3110
+            Portugal                 2528
+           Australia                 1890
+     Channel Islands                 1646
+               Italy                 1507
+              Sweden                 1362
+              Norway                 1308
+              Cyprus                 1157
+             Finland                 1049
+             Austria                  938
+             Denmark                  797
+         Unspecified                  752
+              Greece                  663
+               Japan                  565
+                 USA                  535
+              Poland                  527
+United Arab Emirates                  500
+              Israel                  368
+           Hong Kong                  360
+           Singapore                  346
+               Malta                  299
+              Canada                  228
+             Iceland                  222
+                 RSA                  169
+           Lithuania                  154
+             Bahrain                  126
+              Brazil                   94
+            Thailand                   76
+               Korea                   63
+  European Community                   61
+             Lebanon                   58
+         West Indies                   54
+             Bermuda                   34
+             Nigeria                   32
+      Czech Republic                   30
+        Saudi Arabia                   10

@@ -1,0 +1,39 @@
+
+MISSING VALUE ANALYSIS
+======================
+
+Dataset records: 1033036
+
+MISSING VALUE COUNTS
+Invoice              1
+StockCode            0
+Description       4275
+Quantity             0
+InvoiceDate          0
+Price                0
+Customer ID     235151
+Country              0
+Source_Sheet         0
+
+MISSING VALUE PERCENTAGES
+Invoice          0.00
+StockCode        0.00
+Description      0.41
+Quantity         0.00
+InvoiceDate      0.00
+Price            0.00
+Customer ID     22.76
+Country          0.00
+Source_Sheet     0.00
+
+Missing Customer IDs: 235151
+Missing Invoice records: 1
+Missing Description records: 4275
+
+Potential description recovery candidates:
+2974
+
+StockCodes with multiple known descriptions:
+1232
+
+No missing values have been filled or deleted.

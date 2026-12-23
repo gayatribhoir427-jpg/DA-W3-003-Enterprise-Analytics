@@ -1,0 +1,6 @@
+Invoice,StockCode,Description,Quantity,InvoiceDate,Price,Customer ID,Country,Source_Sheet,Description_Quality_Status,Invoice_Quality_Status,Zero_Price_Status
+A506401,B,Adjust bad debt,1,2010-04-29 13:36:00,-53594.36,,United Kingdom,Year 2009-2010,Available,Available,Non_Zero_Price
+A516228,B,Adjust bad debt,1,2010-07-19 11:24:00,-44031.79,,United Kingdom,Year 2009-2010,Available,Available,Non_Zero_Price
+A528059,B,Adjust bad debt,1,2010-10-20 12:04:00,-38925.87,,United Kingdom,Year 2009-2010,Available,Available,Non_Zero_Price
+A563186,B,Adjust bad debt,1,2011-08-12 14:51:00,-11062.06,,United Kingdom,Year 2010-2011,Available,Available,Non_Zero_Price
+A563187,B,Adjust bad debt,1,2011-08-12 14:52:00,-11062.06,,United Kingdom,Year 2010-2011,Available,Available,Non_Zero_Price

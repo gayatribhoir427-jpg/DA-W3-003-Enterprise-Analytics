@@ -1,0 +1,44 @@
+RFM CUSTOMER SEGMENTATION REPORT
+======================================================================
+
+Total Customers: 5,942
+Total Positive Sales: 17,374,804.27
+
+RFM DEFINITIONS
+----------------------------------------------------------------------
+Recency: Days since last purchase.
+Frequency: Number of distinct customer invoices.
+Monetary: Total positive sales value.
+
+SCORING METHOD
+----------------------------------------------------------------------
+Rank-based quintile scoring from 1 to 5.
+A higher score represents better performance.
+Lower recency days receive a higher R score.
+
+SEGMENT SUMMARY
+----------------------------------------------------------------------
+        RFM_Segment  Total_Customers  Average_Recency_Days  Average_Frequency  Average_Monetary_Value  Total_Positive_Sales  Average_RFM_Score  Customer_Percentage  Sales_Contribution_Percentage
+          Champions             1306                 18.20              20.86                 9096.74           11880348.24              13.92                21.98                          68.38
+    Loyal Customers              699                 85.40               9.46                 2769.60            1935949.68              11.48                11.76                          11.14
+            At Risk              841                369.84               6.00                 1900.13            1598006.86               8.43                14.15                           9.20
+Potential Loyalists              734                 24.36               2.97                 1139.56             836435.45               9.72                12.35                           4.81
+        Hibernating             1535                465.15               1.34                  379.16             582010.78               4.53                25.83                           3.35
+             Others              777                 98.03               2.18                  674.17             523828.13               7.37                13.08                           3.01
+      New Customers               50                  9.16               1.00                  364.50              18225.12               7.60                 0.84                           0.10
+
+VALIDATION RESULTS
+----------------------------------------------------------------------
+PASS: One row per customer
+PASS: No missing RFM scores
+PASS: All RFM scores between 1 and 5
+PASS: No missing customer segments
+PASS: Segment customer counts reconcile
+PASS: Segment sales reconcile
+PASS: Top 20 contains at most 20 customers
+
+SEGMENT INTERPRETATION
+----------------------------------------------------------------------
+Segment labels are rule-based analytical categories, not universal industry standards.
+RFM scores describe historical customer behaviour within this dataset.
+The reference date for recency is 2011-12-09.

@@ -1,0 +1,22 @@
+
+DUPLICATE CLEANING REPORT
+=========================
+
+Original records: 1067371
+Duplicate occurrences removed: 34335
+Records after deduplication: 1033036
+
+Duplicate handling:
+One occurrence of each exact transaction row was retained.
+
+Source worksheet information:
+Preserved in the Source_Sheet column.
+
+Original workbook:
+Not modified.
+
+Cleaned dataset:
+C:\Users\gayat\OneDrive\Documents\Desktop\DA-W3-003_Enterprise_Analytics\02_Cleaned_Datasets\online_retail_II_deduplicated.csv
+
+Removed duplicate audit:
+C:\Users\gayat\OneDrive\Documents\Desktop\DA-W3-003_Enterprise_Analytics\06_Exploratory_Data_Analysis\02_Data_Cleaning\removed_duplicate_occurrences.csv

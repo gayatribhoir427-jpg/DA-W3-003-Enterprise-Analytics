@@ -1,0 +1,36 @@
+
+MONTHLY SALES PERFORMANCE REPORT
+================================
+
+Total months analyzed: 25
+
+Highest positive sales month:
+2011-11
+
+Highest positive sales value:
+1503866.78
+
+Lowest positive sales month:
+2011-02
+
+Lowest positive sales value:
+522545.56
+
+Total positive sales value:
+20476634.01
+
+Total cancellation-indicator value:
+-1462424.18
+
+Total bad-debt adjustment value:
+-158676.14
+
+Total net transaction value:
+18855533.69
+
+Note:
+Cancellation-indicator values are not independently
+verified returns or refunds.
+
+Net transaction value is not finalized accounting revenue.
+2009 and 2011 are partial calendar years.

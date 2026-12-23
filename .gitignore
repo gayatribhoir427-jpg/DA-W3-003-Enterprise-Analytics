@@ -1,0 +1,34 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local secrets and machine-specific files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Keep raw and row-level data out of the public repository
+01_Raw_Datasets/
+02_Cleaned_Datasets/
+
+# Power BI binary: keep local by default; remove this rule only if you
+# intentionally choose to publish the PBIX and have checked file-size/data rules.
+*.pbix
+
+# Temporary exports
+*.tmp
+*.bak
+~$*

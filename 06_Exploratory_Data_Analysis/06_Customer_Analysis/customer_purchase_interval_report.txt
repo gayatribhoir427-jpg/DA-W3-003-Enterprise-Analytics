@@ -1,0 +1,51 @@
+CUSTOMER PURCHASE INTERVAL ANALYSIS REPORT
+===========================================================================
+
+OVERALL METRICS
+---------------------------------------------------------------------------
+Total_Customers_With_Repeat_Purchases: 4255
+Total_Repeat_Purchase_Intervals: 31091
+Average_Interval_Days: 51.68657296323695
+Median_Interval_Days: 24.74
+Minimum_Interval_Days: 0.0
+Maximum_Interval_Days: 714.15
+
+PURCHASE INTERVAL SEGMENTS
+---------------------------------------------------------------------------
+Purchase_Interval_Segment  Purchase_Intervals  Unique_Customers  Average_Interval_Days  Median_Interval_Days  Interval_Share_Percent
+            Within 7 Days                7867              1690                   1.96                  0.77                   25.30
+                8-30 Days                9306              2104                  17.17                 16.13                   29.93
+               31-90 Days                8622              2717                  52.35                 48.99                   27.73
+              91-180 Days                3321              2087                 125.20                120.99                   10.68
+       More Than 180 Days                1975              1740                 285.89                259.80                    6.35
+
+CUSTOMER INTERVAL SUMMARY
+---------------------------------------------------------------------------
+        Customer ID  Repeat_Purchase_Events  Average_Purchase_Interval_Days  Median_Purchase_Interval_Days  Minimum_Purchase_Interval_Days  Maximum_Purchase_Interval_Days
+count   4255.000000             4255.000000                     4255.000000                    4255.000000                     4255.000000                     4255.000000
+mean   15309.839248                7.306933                      102.300620                      92.714982                       56.470327                      174.933083
+std     1699.625499               14.801008                       98.277224                     101.177995                      101.836725                      122.637951
+min    12346.000000                1.000000                        0.000000                       0.000000                        0.000000                        0.000000
+25%    13847.000000                2.000000                       38.580000                      28.080000                        0.010000                       80.065000
+50%    15306.000000                4.000000                       72.330000                      55.970000                       14.860000                      151.830000
+75%    16778.500000                8.000000                      129.845000                     118.190000                       56.430000                      244.980000
+max    18287.000000              397.000000                      714.150000                     714.150000                      714.150000                      714.150000
+
+VALIDATION RESULTS
+---------------------------------------------------------------------------
+PASS: Only valid customer IDs included
+PASS: No missing purchase intervals
+PASS: No negative purchase intervals
+PASS: Interval records reconcile
+PASS: Customer interval summary is unique
+PASS: All interval segments are classified
+PASS: Segment interval counts reconcile
+PASS: Average intervals are non-negative
+
+METHODOLOGY AND LIMITATIONS
+---------------------------------------------------------------------------
+Purchase events are distinct customer-invoice combinations.
+The interval is the elapsed time in days between consecutive valid positive-value purchase invoices.
+Only customers with at least two qualifying purchase invoices have a measurable purchase interval.
+Interval segments are analytical groupings, not universal definitions of customer loyalty or churn.
+Historical purchase intervals do not guarantee future customer behaviour.

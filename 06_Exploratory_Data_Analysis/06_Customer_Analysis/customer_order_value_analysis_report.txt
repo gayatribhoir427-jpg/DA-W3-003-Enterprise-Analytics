@@ -1,0 +1,83 @@
+CUSTOMER ORDER VALUE & BASKET BEHAVIOUR ANALYSIS
+===========================================================================
+
+OVERALL ORDER METRICS
+---------------------------------------------------------------------------
+Total_Orders: 36,969.00
+Unique_Customers: 5,878.00
+Total_Customer_Order_Value: 17,374,786.27
+Average_Order_Value: 469.98
+Median_Order_Value: 303.04
+Minimum_Order_Value: 0.38
+Maximum_Order_Value: 168,469.60
+Average_Quantity_Per_Order: 284.40
+Average_Lines_Per_Order: 21.08
+Average_Unique_Products_Per_Order: 20.80
+
+FINANCIAL RECONCILIATION
+---------------------------------------------------------------------------
+Filtered sales total: £17,374,786.268000
+Order sales total: £17,374,786.268000
+Customer sales total: £17,374,786.268000
+Order vs filtered sales difference: £0.00000000
+Customer vs order sales difference: £0.00000000
+
+ORDER VALUE SEGMENT SUMMARY
+---------------------------------------------------------------------------
+Order_Value_Segment  Total_Orders  Unique_Customers  Total_Order_Value  Average_Order_Value  Average_Quantity  Order_Share_Percent  Sales_Share_Percent
+          Below £50          2415              1237           56594.33                23.43             14.36                 6.53                 0.33
+           £50-£100          2093              1219          160442.62                76.66             46.31                 5.66                 0.92
+          £100-£250         10865              3617         1841512.56               169.49            101.48                29.39                10.60
+          £250-£500         12975              3668         4580095.58               352.99            211.24                35.10                26.36
+         Above £500          8621              2142        10736141.18              1245.35            758.49                23.32                61.79
+
+TOP 20 CUSTOMER ORDERS
+---------------------------------------------------------------------------
+ Customer ID Invoice          Order_Date        Country  Order_Value  Total_Quantity  Unique_Products
+       16446  581483 2011-12-09 09:15:00 United Kingdom    168469.60           80995                1
+       12346  541431 2011-01-18 10:01:00 United Kingdom     77183.60           74215                1
+       14156  493819 2010-01-07 12:34:00           EIRE     44051.60           25018               94
+       15098  556444 2011-06-10 15:28:00 United Kingdom     38970.00              60                1
+       17450  524181 2010-09-27 16:59:00 United Kingdom     33167.80            8172               13
+       17450  567423 2011-09-20 11:05:00 United Kingdom     31698.16           12572               12
+       18102  526934 2010-10-14 09:46:00 United Kingdom     26007.08            5079               15
+       18102  515944 2010-07-15 15:29:00 United Kingdom     22863.36            4992               17
+       12415  556917 2011-06-15 13:37:00      Australia     22775.93           15049              138
+       18102  572209 2011-10-21 12:08:00 United Kingdom     22206.00            1920                7
+       17450  567381 2011-09-20 10:12:00 United Kingdom     22104.80            6760               12
+       18102  517731 2010-08-01 13:31:00 United Kingdom     21984.00            4800               16
+       12415  563614 2011-08-18 08:51:00      Australia     21880.44           12196               97
+       15749  550461 2011-04-18 13:20:00 United Kingdom     21535.90            9014                5
+       14646  572035 2011-10-20 12:03:00    Netherlands     20277.92           13392              125
+       14646  563076 2011-08-11 16:12:00    Netherlands     19150.66           14730              119
+       12931  562439 2011-08-04 18:06:00 United Kingdom     18841.48           11848               22
+       14646  495591 2010-01-26 10:25:00    Netherlands     18570.88           12832               89
+       18102  494243 2010-01-12 15:57:00 United Kingdom     18532.30            7782               44
+       18102  531866 2010-11-10 11:28:00 United Kingdom     18122.17            3976               13
+
+VALIDATION RESULTS
+---------------------------------------------------------------------------
+PASS: No missing customer IDs
+PASS: No missing invoice IDs
+PASS: Customer-invoice combinations are unique
+PASS: All order values are positive
+PASS: All order quantities are positive
+PASS: Order values reconcile with filtered sales
+PASS: Customer values reconcile with order values
+PASS: Customer summary contains unique customers
+PASS: Order value segments reconcile
+PASS: Order value segment sales reconcile
+PASS: Top 20 orders are sorted by value
+PASS: Order value segments are complete
+
+METHODOLOGY AND LIMITATIONS
+---------------------------------------------------------------------------
+Order value is calculated as the sum of positive Line_Amount values for each customer-invoice combination.
+Full numerical precision is preserved during aggregation and in the order-detail and customer-level summary exports. Monetary values are rounded to two decimal places for presentation outputs.
+Only Standard_Positive_Value transactions with known customers and valid invoices and dates are included.
+Average order value is the arithmetic mean of qualifying customer order values.
+Unique products counts distinct StockCode values. It does not necessarily represent distinct physical merchandise products.
+Line records represent transaction rows, not necessarily individual physical items.
+The analysis excludes cancellations, zero-value records, bad-debt adjustments, and transactions without known customer IDs.
+Order value bands are analytical groupings and not universal industry standards.
+Order values are historical transaction measures, not confirmed accounting revenue.

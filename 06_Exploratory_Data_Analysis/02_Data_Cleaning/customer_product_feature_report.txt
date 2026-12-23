@@ -1,0 +1,30 @@
+
+CUSTOMER AND PRODUCT FEATURE REPORT
+===================================
+
+Total records: 1033036
+
+Customer ID status:
+Customer_ID_Status
+Known_Customer         797885
+Missing_Customer_ID    235151
+
+Product description status:
+Product_Description_Status
+Available              1031735
+Missing_Description       1301
+
+Customer analysis eligibility:
+Customer_Analysis_Eligible
+True     797885
+False    235151
+
+Product analysis eligibility:
+Product_Analysis_Eligible
+True    1033036
+
+Unique product codes:
+5304
+
+Unique known customers:
+5942

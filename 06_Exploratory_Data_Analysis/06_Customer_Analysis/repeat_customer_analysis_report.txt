@@ -1,0 +1,30 @@
+REPEAT CUSTOMER ANALYSIS REPORT
+=================================================================
+
+Total customers: 5,942
+Total distinct customer invoices: 44,876
+Customer-linked positive sales: £17,374,804.27
+
+CUSTOMER TYPE SUMMARY
+-----------------------------------------------------------------
+    Customer_Type  Total_Customers  Total_Invoices  Total_Positive_Sales  Total_Cancellation_Indicators  Total_Net_Transaction_Value  Total_Positive_Quantity  Customer_Share_Percent  Revenue_Share_Percent  Average_Invoices_Per_Customer  Average_Positive_Sales_Per_Customer  Average_Sales_Per_Invoice
+One-Time Customer             1461            1461            445252.692                      -57428.55                   387824.142                   358006               24.587681               2.562634                       1.000000                           304.758858                 304.758858
+  Repeat Customer             4481           43415          16929551.576                    -1027384.43                 15902167.146                 10155946               75.412319              97.437366                       9.688686                          3778.074442                 389.947059
+
+KEY BUSINESS INSIGHTS
+-----------------------------------------------------------------
+One-time customers: 1,461
+Repeat customers: 4,481
+Repeat customer share: 75.41%
+Repeat customer revenue share: 97.44%
+
+VALIDATION RESULTS
+-----------------------------------------------------------------
+All customers classified: PASSED
+One-time customers have exactly one invoice: PASSED
+Repeat customers have more than one invoice: PASSED
+Customer counts reconcile: PASSED
+Invoice counts reconcile: PASSED
+Positive sales reconcile: PASSED
+Customer percentages total 100%: PASSED
+Revenue percentages total 100%: PASSED

@@ -1,0 +1,51 @@
+
+NEGATIVE-QUANTITY GROUP ANALYSIS
+================================
+
+Invoice type vs price:
+Price_Group         Non_Zero_Price  Zero_Price
+Invoice_Type                                  
+C_Prefixed_Invoice           19103           0
+Other_Invoice                    0        3393
+
+Missing descriptions by invoice type:
+Description         False  True 
+Invoice_Type                    
+C_Prefixed_Invoice  19103      0
+Other_Invoice        2647    746
+
+Top descriptions in C-prefixed invoices:
+Description
+Manual                                533
+REGENCY CAKESTAND 3 TIER              341
+POSTAGE                               228
+BAKING SET 9 PIECE RETROSPOT          209
+STRAWBERRY CERAMIC TRINKET BOX        181
+Discount                              168
+WHITE HANGING HEART T-LIGHT HOLDER    134
+WHITE CHERRY LIGHTS                   121
+RED RETROSPOT CAKE STAND              107
+SAMPLES                                98
+JAM MAKING SET WITH JARS               87
+PINK CHERRY LIGHTS                     86
+WOOD 2 DRAWER CABINET WHITE FINISH     85
+SWEETHEART CERAMIC TRINKET BOX         73
+SET OF 3 CAKE TINS PANTRY DESIGN       73
+
+Top descriptions in other invoices:
+Description
+check                     121
+damages                    83
+?                          82
+damaged                    78
+missing                    27
+sold as set on dotcom      20
+Damaged                    17
+smashed                     9
+thrown away                 9
+Unsaleable, destroyed.      9
+dotcom                      8
+damages?                    7
+given away                  7
+??                          7
+crushed                     6

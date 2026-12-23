@@ -1,0 +1,34 @@
+
+DATE FEATURE VALIDATION REPORT
+==============================
+
+Total records: 1033036
+
+Missing transaction dates:
+0
+
+Date range:
+2009-12-01 07:45:00 to 2011-12-09 12:50:00
+
+Year distribution:
+Transaction_Year
+2009     44722
+2010    493653
+2011    494661
+
+Quarter distribution:
+Transaction_Quarter
+Q1    200095
+Q2    211116
+Q3    231730
+Q4    390095
+
+Weekday distribution:
+Transaction_Weekday
+Thursday     196189
+Tuesday      191972
+Monday       183699
+Wednesday    177445
+Friday       150312
+Sunday       133017
+Saturday        402

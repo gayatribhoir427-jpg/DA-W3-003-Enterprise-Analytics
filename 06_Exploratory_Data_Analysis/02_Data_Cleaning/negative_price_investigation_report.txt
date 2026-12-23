@@ -1,0 +1,21 @@
+
+NEGATIVE-PRICE INVESTIGATION
+============================
+
+Total dataset records: 1033036
+Negative-price records: 5
+
+Quantity classification:
+Positive: 5
+Negative: 0
+
+StockCode distribution:
+StockCode
+B    5
+
+Description distribution:
+Description
+Adjust bad debt    5
+
+Total negative-price amount:
+-158676.13999999998

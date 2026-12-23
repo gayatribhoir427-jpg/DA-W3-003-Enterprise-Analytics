@@ -1,0 +1,26 @@
+
+NEGATIVE-QUANTITY CLASSIFICATION REPORT
+=======================================
+
+Total records: 1033036
+
+Classification summary:
+Quantity_Quality_Status
+Non_Negative_Quantity                         1010540
+C_Prefixed_Negative_Quantity                    19103
+Other_Invoice_Zero_Price_Negative_Quantity       3393
+
+Negative quantity records: 22496
+
+C-prefixed negative quantity records: 19103
+
+Other-invoice zero-price negative quantity records:
+3393
+
+Business interpretation:
+- C-prefixed negative quantities are cancellation indicators.
+- Other-invoice zero-price negative quantities are kept separate
+  as other operational or adjustment records.
+- These classifications do not independently confirm the
+  underlying business reason.
+- No records were deleted.

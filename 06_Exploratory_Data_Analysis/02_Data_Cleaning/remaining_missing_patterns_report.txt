@@ -1,0 +1,23 @@
+
+REMAINING MISSING DESCRIPTION PATTERN REPORT
+============================================
+
+Total records: 1301
+
+Price:
+Price
+0.0    1301
+
+Customer ID missing: 1301
+Customer ID available: 0
+
+Negative quantity: 746
+Positive quantity: 555
+Zero quantity: 0
+
+C-prefixed invoices: 0
+Other invoices: 1301
+
+Country distribution:
+Country
+United Kingdom    1301

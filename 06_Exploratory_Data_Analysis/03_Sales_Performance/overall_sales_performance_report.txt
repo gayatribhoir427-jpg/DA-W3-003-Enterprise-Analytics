@@ -1,0 +1,30 @@
+
+OVERALL SALES PERFORMANCE REPORT
+================================
+
+Total transaction records: 1033036
+
+Positive sales value: 20476634.02
+
+Cancellation-indicator value: -1462424.18
+
+Bad-debt adjustment value: -158676.14
+
+Zero-value records: 6014
+
+Net transaction value: 18855533.70
+
+Unique invoices: 53628
+
+Unique customers: 5942
+
+Unique products: 5304
+
+Positive quantity total: 11455913
+
+Negative quantity total: -1046134
+
+Note:
+These are dataset-level transaction metrics.
+Cancellation-indicator values are not independently
+verified returns or refunds.
